@@ -1,0 +1,119 @@
+theory pqsdn_v3
+begin
+
+/* Symbolic model of the pqsdn v3 handshake and one rekeying (../PROTOCOL.md).
+   - The network is the Dolev-Yao adversary. Long-term keys can be revealed.
+   - ML-KEM is modelled as public-key encryption of a fresh secret, so implicit
+     rejection and re-encapsulation attacks are outside the model.
+   - AEAD records are modelled as symmetric encryption. Sequence numbers,
+     truncation and the record length are outside the model.
+   - Any agent may act in both roles with the same long-term key.
+   -D=NOPIN removes the check that the controller key is trusted. */
+
+builtins: asymmetric-encryption, symmetric-encryption, signing, hashing
+functions: kdf/2
+
+restriction Eq: "All x y #i. Eq(x,y)@i ==> x = y"
+
+rule Register:
+    [ Fr(~k) ] --> [ !Ltk($A, ~k), !Trusted($A, pk(~k)), Out(pk(~k)) ]
+rule Reveal_ltk:
+    [ !Ltk(A, k) ] --[ Reveal(A) ]-> [ Out(k) ]
+
+rule S1:
+    let m1 = <'m1', ~n, pk(~e)> in
+    [ Fr(~n), Fr(~e), Fr(~sid) ] --> [ Out(m1), S1($S, ~sid, ~e, m1) ]
+
+rule C1:
+    let m1   = <'m1', n, epk>
+        body = <~nc, aenc(~ss, epk), h(pk(kC))>
+        sigC = sign(<'controller', h(<m1, body>)>, kC)
+        th   = h(<m1, body, sigC>)
+        k    = kdf(th, ~ss)
+    in
+    [ In(m1), Fr(~nc), Fr(~ss), Fr(~sid), !Ltk(C, kC) ]
+  --[ RunningC(C, <th, k>) ]->
+    [ Out(<body, sigC>), C1(C, ~sid, th, k) ]
+
+#ifdef NOPIN
+rule S2:
+    let body = <nc, aenc(ss, pk(~e)), h(pkC)>
+        th   = h(<m1, body, sigC>)
+        k    = kdf(th, ss)
+    in
+    [ S1(S, ~sid, ~e, m1), In(<body, sigC>), !Ltk(S, kS)
+    , In(pkC), !Trusted(C, other)
+    ]
+  --[ Eq(verify(sigC, <'controller', h(<m1, body>)>, pkC), true)
+    , CommitS(S, C, <th, k>), RunningS(S, <th, k>) ]->
+    [ Out(senc(<'auth', h(pk(kS)), sign(<'switch', th>, kS)>, <k, 'c2s'>))
+    , S2(S, C, ~sid, k), !Chain(k) ]
+#else
+rule S2:
+    let body = <nc, aenc(ss, pk(~e)), h(pkC)>
+        th   = h(<m1, body, sigC>)
+        k    = kdf(th, ss)
+    in
+    [ S1(S, ~sid, ~e, m1), In(<body, sigC>), !Ltk(S, kS)
+    , !Trusted(C, pkC)
+    ]
+  --[ Eq(verify(sigC, <'controller', h(<m1, body>)>, pkC), true)
+    , CommitS(S, C, <th, k>), RunningS(S, <th, k>) ]->
+    [ Out(senc(<'auth', h(pk(kS)), sign(<'switch', th>, kS)>, <k, 'c2s'>))
+    , S2(S, C, ~sid, k), !Chain(k) ]
+#endif
+
+rule C2:
+    [ C1(C, ~sid, th, k), In(senc(<'auth', h(pkS), sigS>, <k, 'c2s'>)), !Trusted(S, pkS) ]
+  --[ Eq(verify(sigS, <'switch', th>, pkS), true), CommitC(C, S, <th, k>) ]->
+    [ C2(C, S, ~sid, k) ]
+
+/* Rekeying: a fresh ML-KEM exchange inside the channel. */
+rule S_rekey1:
+    [ S2(S, C, ~sid, k), Fr(~e2) ]
+    --> [ Out(senc(<'rekey1', pk(~e2)>, <k, 'c2s'>)), S3(S, C, ~sid, k, ~e2) ]
+rule C_rekey2:
+    let ct = aenc(~s2, epk)
+        k2 = kdf(<'rekey', h(<epk, ct>)>, kdf(k, ~s2)) in
+    [ C2(C, S, ~sid, k), In(senc(<'rekey1', epk>, <k, 'c2s'>)), Fr(~s2) ]
+  --[ RekeyC(C, S, k, k2) ]->
+    [ Out(senc(<'rekey2', ct>, <k, 's2c'>)) ]
+rule S_rekey3:
+    let ct = aenc(s2, pk(~e2))
+        k2 = kdf(<'rekey', h(<pk(~e2), ct>)>, kdf(k, s2)) in
+    [ S3(S, C, ~sid, k, ~e2), In(senc(<'rekey2', ct>, <k, 's2c'>)) ]
+  --[ RekeyS(S, C, k, k2) ]-> [ ]
+rule Reveal_chain:
+    [ !Chain(k) ] --[ RevealChain(k) ]-> [ Out(k) ]
+
+lemma executable: exists-trace
+  "Ex S C t k k2 #i #j #l. CommitS(S,C,t)@i & CommitC(C,S,t)@j & RekeyS(S,C,k,k2)@l
+     & not (Ex A #r. Reveal(A)@r) & not (Ex x #r. RevealChain(x)@r)"
+
+/* Keys stay secret unless the PEER's key leaked BEFORE the session finished.
+   This covers forward secrecy and key-compromise impersonation. */
+lemma secrecy_switch:
+  "All S C th k #i #j. CommitS(S,C,<th,k>)@i & K(k)@j
+     ==> (Ex #r. Reveal(C)@r & #r < #i) | (Ex #r. RevealChain(k)@r)"
+lemma secrecy_controller:
+  "All S C th k #i #j. CommitC(C,S,<th,k>)@i & K(k)@j
+     ==> (Ex #r. Reveal(S)@r & #r < #i) | (Ex #r. RevealChain(k)@r)"
+
+/* Injective agreement on the transcript and the key. */
+lemma agreement_switch:
+  "All S C t #i. CommitS(S,C,t)@i
+     ==> (Ex #j. RunningC(C,t)@j & #j < #i
+            & not (Ex S2 C2 #i2. CommitS(S2,C2,t)@i2 & not (#i2 = #i)))
+       | (Ex #r. Reveal(C)@r & #r < #i)"
+lemma agreement_controller:
+  "All S C t #i. CommitC(C,S,t)@i
+     ==> (Ex #j. RunningS(S,t)@j & #j < #i
+            & not (Ex S2 C2 #i2. CommitC(C2,S2,t)@i2 & not (#i2 = #i)))
+       | (Ex #r. Reveal(S)@r & #r < #i)"
+
+/* A chain key that leaks only AFTER rekeying does not expose the new key. */
+lemma rekey_heals:
+  "All S C k k2 #i #j. RekeyS(S,C,k,k2)@i & K(k2)@j
+     ==> (Ex #r. Reveal(C)@r & #r < #i) | (Ex #r. RevealChain(k)@r & #r < #i)"
+
+end

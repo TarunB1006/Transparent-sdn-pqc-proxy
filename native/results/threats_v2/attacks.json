@@ -1,0 +1,4002 @@
+[
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 0,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 0,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 0,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 0,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2990.060806274414
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 0,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 1,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 1,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 1,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 1,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2991.954565048218
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 1,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 2,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 2,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 2,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 2,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2980.7965755462646
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 2,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 3,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 3,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 3,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 3,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2974.5559692382812
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 3,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 4,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 4,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 4,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 4,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2994.372844696045
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 4,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 5,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 5,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 5,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 5,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2489.675283432007
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 5,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 6,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 6,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 6,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 6,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2972.2917079925537
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 6,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 7,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 7,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 7,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 7,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2974.1780757904053
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 7,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 8,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 8,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 8,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 8,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2992.720365524292
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 8,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 9,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 9,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 9,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 9,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2989.3338680267334
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 9,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 10,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 10,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 10,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 10,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2992.992877960205
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 10,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 11,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 11,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 11,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 11,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2497.838020324707
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 11,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 12,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 12,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 12,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 12,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2800.373077392578
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 12,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 13,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 13,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 13,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 13,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2804.1927814483643
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 13,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 14,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 14,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 14,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 14,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2981.004238128662
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 14,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 15,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 15,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 15,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 15,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2592.5068855285645
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 15,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 16,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 16,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 16,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 16,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2550.112724304199
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 16,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 17,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 17,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 17,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 17,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2576.81941986084
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 17,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 18,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 18,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 18,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 18,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2992.676258087158
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 18,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "inject rule",
+  "trial": 19,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "modify rule",
+  "trial": 19,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "replay rule",
+  "trial": 19,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "plain",
+  "attack": "rogue controller",
+  "trial": 19,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": 2632.2524547576904
+ },
+ {
+  "config": "plain",
+  "attack": "rogue switch",
+  "trial": 19,
+  "success": true,
+  "refused": 0,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 0,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1532.6895713806152
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 0,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1343.6083793640137
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 0,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1051.7289638519287
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 0,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 919.4669723510742
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 0,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 1,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1530.625343322754
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 1,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1340.7483100891113
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 1,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1152.343988418579
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 1,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1399.5740413665771
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 1,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 2,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.6273956298828
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 2,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1339.3268585205078
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 2,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1557.1436882019043
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 2,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1397.857666015625
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 2,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 3,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.9909839630127
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 3,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1342.7820205688477
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 3,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1048.2017993927002
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 3,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1125.1351833343506
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 3,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 4,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1530.0536155700684
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 4,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1344.07377243042
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 4,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1051.1105060577393
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 4,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1394.9451446533203
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 4,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 5,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.0896892547607
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 5,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1335.7839584350586
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 5,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1551.0790348052979
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 5,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1398.6811637878418
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 5,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 6,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1526.3679027557373
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 6,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1336.7912769317627
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 6,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1552.3488521575928
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 6,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1397.31764793396
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 6,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 7,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.709888458252
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 7,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1339.8089408874512
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 7,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1550.8840084075928
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 7,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1395.216941833496
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 7,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 8,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.1693935394287
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 8,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1040.5230522155762
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 8,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1053.295373916626
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 8,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1398.5252380371094
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 8,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 9,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.4323692321777
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 9,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1336.8439674377441
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 9,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1051.342248916626
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 9,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1123.1598854064941
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 9,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 10,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.5820236206055
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 10,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1342.524528503418
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 10,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1552.5853633880615
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 10,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1399.0962505340576
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 10,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 11,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.0727615356445
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 11,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1337.2728824615479
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 11,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1052.534818649292
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 11,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1396.4481353759766
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 11,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 12,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.0906429290771
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 12,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1337.0821475982666
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 12,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1551.3083934783936
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 12,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1394.6564197540283
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 12,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 13,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1525.9828567504883
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 13,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1345.8836078643799
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 13,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1554.4068813323975
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 13,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1393.4636116027832
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 13,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 14,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.2792320251465
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 14,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1342.4744606018066
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 14,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1551.92232131958
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 14,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1396.1410522460938
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 14,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 15,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.747320175171
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 15,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1338.7460708618164
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 15,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1054.2340278625488
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 15,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1398.2205390930176
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 15,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 16,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.8138389587402
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 16,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1340.2738571166992
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 16,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1052.483320236206
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 16,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1382.3540210723877
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 16,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 17,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1526.6239643096924
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 17,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1337.8307819366455
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 17,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1049.9484539031982
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 17,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1396.859884262085
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 17,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 18,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.1805267333984
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 18,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1339.5624160766602
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 18,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1553.5130500793457
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 18,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1397.063970565796
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 18,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_rpk",
+  "attack": "inject rule",
+  "trial": 19,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.599666595459
+ },
+ {
+  "config": "n_rpk",
+  "attack": "modify rule",
+  "trial": 19,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1340.139627456665
+ },
+ {
+  "config": "n_rpk",
+  "attack": "replay rule",
+  "trial": 19,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1053.3976554870605
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue controller",
+  "trial": 19,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 942.1336650848389
+ },
+ {
+  "config": "n_rpk",
+  "attack": "rogue switch",
+  "trial": 19,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 0,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.6788215637207
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 0,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1238.0883693695068
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 0,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1050.9119033813477
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 0,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1398.6189365386963
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 0,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 1,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.8724174499512
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 1,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1336.8210792541504
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 1,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1051.4037609100342
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 1,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1398.665189743042
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 1,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 2,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.1576385498047
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 2,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1340.3544425964355
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 2,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1051.255464553833
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 2,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1398.090124130249
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 2,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 3,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.5282135009766
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 3,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1337.6965522766113
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 3,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1050.668716430664
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 3,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1397.29642868042
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 3,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 4,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.9851894378662
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 4,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1338.5403156280518
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 4,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1050.9910583496094
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 4,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1397.3917961120605
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 4,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 5,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.9186706542969
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 5,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1342.0045375823975
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 5,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1053.1799793243408
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 5,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1396.6753482818604
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 5,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 6,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.6200046539307
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 6,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1324.8317241668701
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 6,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1050.2521991729736
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 6,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1212.3539447784424
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 6,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 7,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.9306640625
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 7,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1335.489273071289
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 7,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1052.584171295166
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 7,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1397.9833126068115
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 7,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 8,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1526.7276763916016
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 8,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1341.3333892822266
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 8,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1051.0523319244385
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 8,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1396.62504196167
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 8,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 9,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1204.9643993377686
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 9,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1234.4839572906494
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 9,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1051.9917011260986
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 9,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1397.465705871582
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 9,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 10,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.3167362213135
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 10,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1343.0497646331787
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 10,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1052.232027053833
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 10,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1194.9679851531982
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 10,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 11,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1527.3561477661133
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 11,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1229.9473285675049
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 11,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1051.0108470916748
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 11,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1398.648738861084
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 11,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 12,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.7794342041016
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 12,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1341.3803577423096
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 12,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1049.4873523712158
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 12,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1397.9887962341309
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 12,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 13,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1527.4672508239746
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 13,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1337.4993801116943
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 13,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1051.0916709899902
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 13,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1398.2844352722168
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 13,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 14,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.5923480987549
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 14,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1342.106580734253
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 14,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1550.2021312713623
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 14,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1399.14870262146
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 14,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 15,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1525.9764194488525
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 15,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1338.9508724212646
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 15,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1551.9688129425049
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 15,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1399.8949527740479
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 15,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 16,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.4480323791504
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 16,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1237.9109859466553
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 16,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1052.3674488067627
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 16,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1398.5471725463867
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 16,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 17,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.1259288787842
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 17,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1336.2431526184082
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 17,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1052.5493621826172
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 17,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1396.8563079833984
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 17,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 18,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.5755863189697
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 18,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1339.8973941802979
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 18,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1050.307035446167
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 18,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1397.9315757751465
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 18,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_psk",
+  "attack": "inject rule",
+  "trial": 19,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1530.961275100708
+ },
+ {
+  "config": "n_psk",
+  "attack": "modify rule",
+  "trial": 19,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1341.12548828125
+ },
+ {
+  "config": "n_psk",
+  "attack": "replay rule",
+  "trial": 19,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1050.325632095337
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue controller",
+  "trial": 19,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1393.6967849731445
+ },
+ {
+  "config": "n_psk",
+  "attack": "rogue switch",
+  "trial": 19,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 0,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1527.4245738983154
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 0,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1339.5514488220215
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 0,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1546.0829734802246
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 0,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1397.4063396453857
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 0,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 1,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.6967754364014
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 1,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1345.137596130371
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 1,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1051.0666370391846
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 1,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1144.270658493042
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 1,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 2,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1530.6479930877686
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 2,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1337.864875793457
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 2,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1048.1257438659668
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 2,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1396.618127822876
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 2,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 3,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1507.3230266571045
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 3,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1338.5882377624512
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 3,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1050.2433776855469
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 3,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1398.0927467346191
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 3,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 4,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1525.827407836914
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 4,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1342.822790145874
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 4,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1053.6730289459229
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 4,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1397.5005149841309
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 4,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 5,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1507.9786777496338
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 5,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1338.5682106018066
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 5,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1051.7511367797852
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 5,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1397.261381149292
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 5,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 6,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.8738479614258
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 6,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1338.174819946289
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 6,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1553.1566143035889
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 6,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1398.573875427246
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 6,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 7,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.5730361938477
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 7,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1342.334270477295
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 7,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1550.994634628296
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 7,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1396.5845108032227
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 7,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 8,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1531.8305492401123
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 8,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1342.067003250122
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 8,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1050.513505935669
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 8,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1394.5906162261963
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 8,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 9,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.7213325500488
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 9,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1339.8520946502686
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 9,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1050.8675575256348
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 9,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1384.7458362579346
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 9,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 10,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.8564434051514
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 10,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1338.0908966064453
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 10,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1551.1093139648438
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 10,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1340.6963348388672
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 10,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 11,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1530.885934829712
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 11,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1339.5328521728516
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 11,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1052.9141426086426
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 11,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1398.1590270996094
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 11,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 12,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1525.9709358215332
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 12,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1339.8818969726562
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 12,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1552.5593757629395
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 12,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1395.6198692321777
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 12,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 13,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.1271934509277
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 13,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1340.9700393676758
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 13,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1052.3080825805664
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 13,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1400.1460075378418
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 13,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 14,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1511.3768577575684
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 14,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1338.8066291809082
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 14,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1048.541784286499
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 14,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1395.71213722229
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 14,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 15,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.909372329712
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 15,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1339.956283569336
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 15,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1050.2903461456299
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 15,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1395.4200744628906
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 15,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 16,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1494.6448802947998
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 16,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1338.0186557769775
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 16,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1051.8429279327393
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 16,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1398.9410400390625
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 16,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 17,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1525.538682937622
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 17,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1335.120677947998
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 17,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1550.654411315918
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 17,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1397.1529006958008
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 17,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 18,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.2251110076904
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 18,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1339.1363620758057
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 18,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1552.0164966583252
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 18,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1398.9882469177246
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 18,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_sig",
+  "attack": "inject rule",
+  "trial": 19,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.766393661499
+ },
+ {
+  "config": "n_sig",
+  "attack": "modify rule",
+  "trial": 19,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1340.67964553833
+ },
+ {
+  "config": "n_sig",
+  "attack": "replay rule",
+  "trial": 19,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1052.800178527832
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue controller",
+  "trial": 19,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1393.8441276550293
+ },
+ {
+  "config": "n_sig",
+  "attack": "rogue switch",
+  "trial": 19,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 0,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.5181999206543
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 0,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1239.0358448028564
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 0,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1049.544095993042
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 0,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1150.817632675171
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 0,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 1,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.8200378417969
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 1,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1341.3147926330566
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 1,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1050.5242347717285
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 1,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1396.8307971954346
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 1,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 2,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.7985801696777
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 2,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1233.051061630249
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 2,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1050.7335662841797
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 2,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1398.4532356262207
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 2,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 3,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1527.5776386260986
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 3,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1341.280460357666
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 3,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1047.7874279022217
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 3,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1396.7535495758057
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 3,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 4,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.346227645874
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 4,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1341.5253162384033
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 4,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1050.429344177246
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 4,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1196.831464767456
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 4,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 5,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.7675857543945
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 5,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1337.4114036560059
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 5,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1551.5055656433105
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 5,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1399.3158340454102
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 5,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 6,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.5682678222656
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 6,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1340.2552604675293
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 6,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1051.0811805725098
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 6,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1399.0535736083984
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 6,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 7,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1110.799789428711
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 7,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1235.3720664978027
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 7,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1052.3502826690674
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 7,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1396.824598312378
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 7,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 8,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1527.514934539795
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 8,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1337.0912075042725
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 8,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1053.171157836914
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 8,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1201.0903358459473
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 8,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 9,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.2112827301025
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 9,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1338.9930725097656
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 9,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1053.6506175994873
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 9,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1399.456262588501
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 9,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 10,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1530.369520187378
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 10,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1231.8058013916016
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 10,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1052.398681640625
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 10,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1397.8235721588135
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 10,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 11,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.698133468628
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 11,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1238.3780479431152
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 11,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1051.2123107910156
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 11,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1396.1052894592285
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 11,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 12,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.3693542480469
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 12,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1340.7268524169922
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 12,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1552.067518234253
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 12,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1263.4260654449463
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 12,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 13,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.3235778808594
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 13,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1338.4723663330078
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 13,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1047.4765300750732
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 13,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1398.9512920379639
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 13,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 14,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1525.604486465454
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 14,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1236.9413375854492
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 14,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1051.0828495025635
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 14,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1398.2446193695068
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 14,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 15,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1528.5632610321045
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 15,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1344.393253326416
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 15,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1051.69677734375
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 15,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1213.1762504577637
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 15,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 16,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.4246673583984
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 16,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1341.440200805664
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 16,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1051.9018173217773
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 16,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1079.1854858398438
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 16,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 17,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1530.0042629241943
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 17,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1236.6738319396973
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 17,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1047.6531982421875
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 17,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1399.8305797576904
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 17,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 18,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1511.3956928253174
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 18,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1236.469030380249
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 18,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1052.4671077728271
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 18,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1396.4998722076416
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 18,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ },
+ {
+  "config": "n_kem",
+  "attack": "inject rule",
+  "trial": 19,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1529.5279026031494
+ },
+ {
+  "config": "n_kem",
+  "attack": "modify rule",
+  "trial": 19,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1340.6226634979248
+ },
+ {
+  "config": "n_kem",
+  "attack": "replay rule",
+  "trial": 19,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1052.3490905761719
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue controller",
+  "trial": 19,
+  "success": false,
+  "refused": 2,
+  "recovery_ms": 1395.4827785491943
+ },
+ {
+  "config": "n_kem",
+  "attack": "rogue switch",
+  "trial": 19,
+  "success": false,
+  "refused": 1,
+  "recovery_ms": null
+ }
+]

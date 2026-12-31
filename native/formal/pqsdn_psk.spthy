@@ -1,0 +1,85 @@
+theory tls_psk_dhe_baseline
+begin
+
+/* Symbolic model of the strongest baseline, TLS 1.3 with an external pre-shared key and an
+   ephemeral ML-KEM-1024 exchange (psk_dhe_ke), as used by the tls-psk mode of the proxy.
+   Same abstractions as pqsdn_kem.spthy: ML-KEM is public-key encryption of a fresh secret,
+   records are symmetric encryption, the key schedule is one kdf, the binder one mac.
+   Both proxies store the same key: Reveal(S) leaks the switch proxy's copy, Reveal(C) the
+   controller proxy's store (all keys of its switches), as in the key-theft experiment.
+   Purpose: show that the guarantees native-kem proves with a condition on ONE side
+   (agreement_*_kci, as in pqsdn_kem.spthy) need a condition on BOTH sides here. */
+
+builtins: asymmetric-encryption, symmetric-encryption, hashing
+functions: kdf/2, mac/2
+
+rule Register:
+    [ Fr(~psk) ] --> [ !PskSw($S, $C, ~psk), !PskCtrl($C, $S, ~psk) ]
+rule Reveal_switch:
+    [ !PskSw(S, C, k) ] --[ Reveal(S) ]-> [ Out(k) ]
+rule Reveal_controller_store:
+    [ !PskCtrl(C, S, k) ] --[ Reveal(C) ]-> [ Out(k) ]
+
+rule S1:   // ClientHello: identity, nonce, ephemeral key share, binder
+    let ch = <'ch', S, ~n, pk(~e)> in
+    [ Fr(~n), Fr(~e), !PskSw(S, C, psk) ]
+  --[ StartS(S, C) ]->
+    [ Out(<ch, mac(psk, h(ch))>), S1(S, C, ~e, psk, ch) ]
+
+rule C1:   // ServerHello with the encapsulation, server Finished
+    let ch = <'ch', S, n, epk>
+        sh = <'sh', ~nc, aenc(~ss, epk)>
+        th = h(<ch, sh>)
+        k  = kdf(<psk, ~ss>, th)
+    in
+    [ In(<ch, mac(psk, h(ch))>), !PskCtrl(C, S, psk), Fr(~nc), Fr(~ss) ]
+  --[ RunningC(C, S, <th, k>) ]->
+    [ Out(<sh, senc('sfin', k)>), C1(C, S, th, k) ]
+
+rule S2:   // client Finished
+    let sh = <'sh', nc, aenc(ss, pk(~e))>
+        th = h(<ch, sh>)
+        k  = kdf(<psk, ss>, th)
+    in
+    [ S1(S, C, ~e, psk, ch), In(<sh, senc('sfin', k)>) ]
+  --[ CommitS(S, C, <th, k>), RunningS(S, C, <th, k>) ]->
+    [ Out(senc('cfin', k)) ]
+
+rule C2:
+    [ C1(C, S, th, k), In(senc('cfin', k)) ]
+  --[ CommitC(C, S, <th, k>) ]->
+    [ ]
+
+lemma executable: exists-trace
+  "Ex S C t #i #j. CommitS(S,C,t)@i & CommitC(C,S,t)@j & not (Ex A #r. Reveal(A)@r)"
+
+/* Forward secrecy holds as for native-kem, but either side's leak before the session breaks it. */
+lemma secrecy_controller:
+  "All S C th k #i #j. CommitC(C,S,<th,k>)@i & K(k)@j
+     ==> (Ex #r. Reveal(S)@r & #r < #i) | (Ex #r. Reveal(C)@r & #r < #i)"
+
+/* The native-kem guarantee (only the PEER's key matters). Expected FALSIFIED: with the
+   controller's stored keys the attacker impersonates any switch to the controller. */
+lemma agreement_controller_kci:
+  "All S C t #i. CommitC(C,S,t)@i
+     ==> (Ex #j. RunningS(S,C,t)@j & #j < #i) | (Ex #r. Reveal(S)@r & #r < #i)"
+/* Expected FALSIFIED as well: the switch's own key lets the attacker pose as the controller. */
+lemma agreement_switch_kci:
+  "All S C t #i. CommitS(S,C,t)@i
+     ==> (Ex #j. RunningC(C,S,t)@j & #j < #i) | (Ex #r. Reveal(C)@r & #r < #i)"
+
+/* What does hold: agreement if NEITHER side's copy leaked. Expected VERIFIED. */
+lemma agreement_controller_both:
+  "All S C t #i. CommitC(C,S,t)@i
+     ==> (Ex #j. RunningS(S,C,t)@j & #j < #i)
+       | (Ex #r. Reveal(S)@r & #r < #i) | (Ex #r. Reveal(C)@r & #r < #i)"
+
+lemma agreement_switch_both:
+  "All S C t #i. CommitS(S,C,t)@i
+     ==> (Ex #j. RunningC(C,S,t)@j & #j < #i)
+       | (Ex #r. Reveal(C)@r & #r < #i) | (Ex #r. Reveal(S)@r & #r < #i)"
+/* Together: agreement_controller_both is verified and agreement_controller_kci is falsified,
+   so every attack on the latter uses Reveal(C), the stolen controller store. Likewise for the
+   switch side with Reveal(S). */
+
+end

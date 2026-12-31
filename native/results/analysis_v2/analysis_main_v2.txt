@@ -1,0 +1,462 @@
+== wire: median bytes up, down, segments, range
+plain              128     112  total     240  segs 3/4  range 0  n=10
+n_classical       2137    2466  total    4604  segs 5/4  range 554  n=10
+n_hybrid         11505   11608  total   23113  segs 11/10  range 277  n=10
+n_x509           15441   15640  total   31081  segs 14/13  range 277  n=10
+n_x509_chain     22865   23064  total   45929  segs 20/18  range 277  n=10
+n_rpk            10589   10776  total   21365  segs 11/10  range 277  n=10
+n_psk             2920    2922  total    5842  segs 6/4  range 277  n=10
+n_sig             7320    6811  total   14131  segs 9/7  range 276  n=10
+n_kem             4360    3752  total    8112  segs 7/5  range 276  n=10
+stunnel_l5       14192   14195  total   28387  segs 14/14  range 22  n=10
+
+failures: {'rtt_loss': 0, 'storm': 0, 'storm_emu': 0, 'arrival_emu': 0} connections: 123000
+
+== registration p50 ms, no loss, by RTT
+                             0               2              10              50             100
+plain                  1.4±0.1         7.5±0.1        31.8±0.1       151.8±0.0       301.9±0.0
+n_classical            5.6±0.1        13.6±0.2        46.0±0.2       206.5±0.3       406.3±0.2
+n_hybrid              12.0±0.4        19.9±0.7        52.5±0.7       213.1±0.7       412.6±0.6
+n_x509                13.6±0.6        22.2±0.6        62.4±0.4       263.0±0.5       513.0±0.6
+n_x509_chain          15.4±0.8        26.6±0.5        75.5±0.7       316.1±0.5       616.7±0.3
+n_rpk                 11.8±0.6        19.9±0.6        52.4±0.5       212.4±0.5       412.7±0.4
+n_psk                  4.6±0.1        12.4±0.2        44.8±0.2       205.3±0.2       405.2±0.2
+n_sig                 10.6±0.4        18.5±0.6        50.9±0.6       210.9±0.4       411.0±0.5
+n_kem                  4.5±0.1        12.3±0.1        44.7±0.1       205.0±0.2       404.9±0.2
+stunnel_l5            12.8±0.2        21.6±0.7        60.5±0.5       261.0±0.3       510.9±0.4
+-- registration (family of 30)
+   ('n_kem', 0)                           vs n_rpk           -62.2%  pHolm=6e-09
+   ('n_kem', 2)                           vs n_rpk           -38.3%  pHolm=3.9e-09
+   ('n_kem', 10)                          vs n_rpk           -14.7%  pHolm=2e-10
+   ('n_kem', 50)                          vs n_rpk            -3.5%  pHolm=4.1e-11
+   ('n_kem', 100)                         vs n_rpk            -1.9%  pHolm=2.6e-13
+   ('n_kem', 0)                           vs n_psk            -3.0%  pHolm=0.11  n.s.
+   ('n_kem', 2)                           vs n_psk            -0.7%  pHolm=0.56  n.s.
+   ('n_kem', 10)                          vs n_psk            -0.2%  pHolm=0.56  n.s.
+   ('n_kem', 50)                          vs n_psk            -0.2%  pHolm=0.068  n.s.
+   ('n_kem', 100)                         vs n_psk            -0.1%  pHolm=0.11  n.s.
+   ('n_kem', 0)                           vs n_x509          -67.3%  pHolm=9.3e-10
+   ('n_kem', 2)                           vs n_x509          -44.5%  pHolm=4.7e-10
+   ('n_kem', 10)                          vs n_x509          -28.3%  pHolm=3.5e-16
+   ('n_kem', 50)                          vs n_x509          -22.1%  pHolm=1.7e-19
+   ('n_kem', 100)                         vs n_x509          -21.1%  pHolm=3.1e-21
+   ('n_sig', 0)                           vs n_rpk           -10.4%  pHolm=0.01
+   ('n_sig', 2)                           vs n_rpk            -7.0%  pHolm=0.0082
+   ('n_sig', 10)                          vs n_rpk            -2.7%  pHolm=0.0073
+   ('n_sig', 50)                          vs n_rpk            -0.7%  pHolm=0.00028
+   ('n_sig', 100)                         vs n_rpk            -0.4%  pHolm=0.00023
+   ('n_sig', 0)                           vs n_psk          +130.3%  pHolm=5.1e-11
+   ('n_sig', 2)                           vs n_psk           +49.7%  pHolm=2.8e-09
+   ('n_sig', 10)                          vs n_psk           +13.7%  pHolm=8.2e-09
+   ('n_sig', 50)                          vs n_psk            +2.7%  pHolm=1.7e-12
+   ('n_sig', 100)                         vs n_psk            +1.4%  pHolm=7e-10
+   ('n_sig', 0)                           vs n_x509          -22.5%  pHolm=1.3e-06
+   ('n_sig', 2)                           vs n_x509          -16.4%  pHolm=1.1e-07
+   ('n_sig', 10)                          vs n_x509          -18.3%  pHolm=4.1e-14
+   ('n_sig', 50)                          vs n_x509          -19.8%  pHolm=7.7e-27
+   ('n_sig', 100)                         vs n_x509          -19.9%  pHolm=1.3e-32
+slope = round trips: {'plain': 3.0, 'n_classical': 4.01, 'n_hybrid': 4.0, 'n_x509': 5.01, 'n_x509_chain': 6.02, 'n_rpk': 4.01, 'n_psk': 4.01, 'n_sig': 4.0, 'n_kem': 4.01, 'stunnel_l5': 5.0}
+
+== registration p50 ms at 10 ms RTT by loss %
+                             0               1               2
+plain                 31.8±0.1        31.8±0.0        31.8±0.1
+n_classical           46.0±0.2        46.0±0.2        46.2±0.3
+n_hybrid              52.5±0.7        52.5±0.7        55.9±3.2
+n_x509                62.4±0.4        63.9±1.0        66.1±1.9
+n_x509_chain          75.5±0.7        77.1±0.9        78.9±2.2
+n_rpk                 52.4±0.5        52.9±0.9        55.4±2.0
+n_psk                 44.8±0.2        45.0±0.2        45.0±0.2
+n_sig                 50.9±0.6        51.4±0.6        53.9±3.0
+n_kem                 44.7±0.1        44.7±0.2        45.1±0.3
+stunnel_l5            60.5±0.5        61.6±1.6        61.8±0.9
+
+== registration p95 ms at 10 ms RTT by loss %
+                             0               1               2
+plain                 31.9±0.2     281.6±303.5     634.9±324.3
+n_classical           46.6±0.4     282.5±210.9     283.8±218.3
+n_hybrid              56.5±1.1     251.5±228.9     396.2±264.2
+n_x509                66.9±0.9      178.9±79.4     323.1±211.7
+n_x509_chain          79.8±0.9     273.6±220.9     403.6±216.7
+n_rpk                 57.1±1.1     152.7±105.8     522.0±286.4
+n_psk                 45.5±0.3      115.8±73.6     412.1±260.3
+n_sig                 55.3±1.3     307.2±300.4     499.4±300.5
+n_kem                 45.2±0.3      115.9±71.2     330.2±187.9
+stunnel_l5            64.2±0.8     259.7±225.6     289.5±219.5
+
+== registration p50 ms at 50 ms RTT by loss %
+                             0               1               2
+plain                151.8±0.0       151.8±0.0       151.9±0.0
+n_classical          206.5±0.3       206.5±0.3       206.5±0.3
+n_hybrid             213.1±0.7      218.7±11.0      220.2±10.4
+n_x509               263.0±0.5       263.7±0.8       265.0±1.3
+n_x509_chain         316.1±0.5       317.7±0.9      333.5±16.0
+n_rpk                212.4±0.5      220.2±14.3      228.8±16.2
+n_psk                205.3±0.2       205.4±0.3       205.4±0.2
+n_sig                210.9±0.4       212.2±1.3      217.5±10.9
+n_kem                205.0±0.2       205.1±0.2       205.2±0.2
+stunnel_l5           261.0±0.3       261.9±0.4       264.7±3.9
+
+== registration p95 ms at 50 ms RTT by loss %
+                             0               1               2
+plain                152.0±0.1     269.5±108.9     397.0±219.5
+n_classical          207.4±0.4     423.3±236.9     629.1±244.4
+n_hybrid             217.6±0.9     562.4±305.1      489.3±43.3
+n_x509               267.7±0.8      387.5±79.3     692.9±238.2
+n_x509_chain         321.8±0.7      539.1±94.1     787.4±310.6
+n_rpk                217.3±1.1     577.5±280.7     894.2±296.7
+n_psk                206.0±0.4     490.8±295.7     631.3±302.7
+n_sig                215.6±1.1     494.4±223.0     658.1±259.1
+n_kem                205.6±0.3      348.2±94.0      404.7±86.2
+stunnel_l5           264.0±0.9     485.1±215.7     636.2±271.4
+
+== storm: all registered ms (instrumented)
+                            20              45              80             125
+plain                 19.3±0.9        35.4±0.8        59.4±2.9        92.3±3.0
+n_classical           26.5±0.8        47.8±2.0        73.5±1.9     306.8±190.6
+n_hybrid              35.3±1.2        58.3±2.0        86.7±2.1       128.0±4.0
+n_x509                39.1±1.1        61.8±1.5        95.1±2.7       132.9±4.3
+n_x509_chain          45.4±1.2        69.6±1.5       103.3±2.4       146.2±2.9
+n_rpk                 37.2±1.1        59.4±2.2        88.6±2.5       130.1±3.5
+n_psk                 24.6±0.7        44.6±1.7        71.8±2.0     299.8±186.3
+n_sig                 34.1±1.1        55.0±1.6        82.0±2.6       124.9±3.7
+n_kem                 23.8±0.5        44.0±1.8        71.1±2.0     448.1±224.2
+stunnel_l5            48.0±1.8        87.5±2.4       146.6±1.9       229.2±3.7
+-- storm time, means, EXPLORATORY, the planned test is Mann-Whitney below (family of 24)
+   ('n_kem', 20)                          vs n_rpk           -36.0%  pHolm=3.5e-17
+   ('n_kem', 45)                          vs n_rpk           -25.9%  pHolm=1.8e-12
+   ('n_kem', 80)                          vs n_rpk           -19.8%  pHolm=1.8e-12
+   ('n_kem', 125)                         vs n_rpk          +244.3%  pHolm=0.063  n.s.
+   ('n_kem', 20)                          vs n_psk            -3.3%  pHolm=0.31  n.s.
+   ('n_kem', 45)                          vs n_psk            -1.3%  pHolm=1  n.s.
+   ('n_kem', 80)                          vs n_psk            -1.0%  pHolm=1  n.s.
+   ('n_kem', 125)                         vs n_psk           +49.5%  pHolm=0.88  n.s.
+   ('n_kem', 20)                          vs n_x509          -39.2%  pHolm=6.7e-20
+   ('n_kem', 45)                          vs n_x509          -28.8%  pHolm=1e-16
+   ('n_kem', 80)                          vs n_x509          -25.3%  pHolm=3.1e-15
+   ('n_kem', 125)                         vs n_x509         +237.3%  pHolm=0.063  n.s.
+   ('n_sig', 20)                          vs n_rpk            -8.2%  pHolm=0.0031
+   ('n_sig', 45)                          vs n_rpk            -7.4%  pHolm=0.016
+   ('n_sig', 80)                          vs n_rpk            -7.4%  pHolm=0.0043
+   ('n_sig', 125)                         vs n_rpk            -4.0%  pHolm=0.21  n.s.
+   ('n_sig', 20)                          vs n_psk           +38.7%  pHolm=3.4e-15
+   ('n_sig', 45)                          vs n_psk           +23.3%  pHolm=6.2e-10
+   ('n_sig', 80)                          vs n_psk           +14.2%  pHolm=1.7e-06
+   ('n_sig', 125)                         vs n_psk           -58.4%  pHolm=0.31  n.s.
+   ('n_sig', 20)                          vs n_x509          -12.8%  pHolm=5.7e-07
+   ('n_sig', 45)                          vs n_x509          -11.0%  pHolm=2.2e-06
+   ('n_sig', 80)                          vs n_x509          -13.8%  pHolm=1.5e-07
+   ('n_sig', 125)                         vs n_x509           -6.0%  pHolm=0.049
+
+== storm: ctrl CPU ms (real OVS)
+                            20              45              80             125
+plain                     20±3            49±5            80±8           186±8
+n_classical               81±7           172±6          293±12          515±12
+n_hybrid                165±13          354±15          600±18         1052±40
+n_x509                  186±12           417±9          677±31         1194±56
+n_x509_chain            220±16          476±13          811±30         1361±47
+n_rpk                    172±6          354±15          595±23         1047±46
+n_psk                     65±6           136±7           234±8          422±14
+n_sig                   144±13          312±16          526±17          917±25
+n_kem                     55±5           123±8           220±5          394±12
+stunnel_l5               213±9           478±7          779±23         1363±55
+-- storm ctrl CPU (family of 24)
+   ('n_kem', 20)                          vs n_rpk           -68.0%  pHolm=1.8e-16
+   ('n_kem', 45)                          vs n_rpk           -65.3%  pHolm=1.1e-12
+   ('n_kem', 80)                          vs n_rpk           -63.0%  pHolm=1.8e-10
+   ('n_kem', 125)                         vs n_rpk           -62.4%  pHolm=3.3e-10
+   ('n_kem', 20)                          vs n_psk           -15.4%  pHolm=0.021
+   ('n_kem', 45)                          vs n_psk            -9.6%  pHolm=0.021
+   ('n_kem', 80)                          vs n_psk            -6.0%  pHolm=0.013
+   ('n_kem', 125)                         vs n_psk            -6.6%  pHolm=0.013
+   ('n_kem', 20)                          vs n_x509          -70.4%  pHolm=5.8e-10
+   ('n_kem', 45)                          vs n_x509          -70.5%  pHolm=6.4e-20
+   ('n_kem', 80)                          vs n_x509          -67.5%  pHolm=6.4e-10
+   ('n_kem', 125)                         vs n_x509          -67.0%  pHolm=4.8e-10
+   ('n_sig', 20)                          vs n_rpk           -16.3%  pHolm=0.004
+   ('n_sig', 45)                          vs n_rpk           -11.9%  pHolm=0.0024
+   ('n_sig', 80)                          vs n_rpk           -11.6%  pHolm=0.00039
+   ('n_sig', 125)                         vs n_rpk           -12.4%  pHolm=0.00048
+   ('n_sig', 20)                          vs n_psk          +121.5%  pHolm=2.4e-07
+   ('n_sig', 45)                          vs n_psk          +129.4%  pHolm=4e-10
+   ('n_sig', 80)                          vs n_psk          +124.8%  pHolm=7.3e-13
+   ('n_sig', 125)                         vs n_psk          +117.3%  pHolm=1.9e-14
+   ('n_sig', 20)                          vs n_x509          -22.6%  pHolm=0.00041
+   ('n_sig', 45)                          vs n_x509          -25.2%  pHolm=4.5e-08
+   ('n_sig', 80)                          vs n_x509          -22.3%  pHolm=1.6e-06
+   ('n_sig', 125)                         vs n_x509          -23.2%  pHolm=1.9e-06
+
+== storm: ctrl RSS MB
+                            20              45              80             125
+plain                 58.2±0.0        58.7±0.0        60.0±0.0        61.5±0.0
+n_classical           71.7±0.0        76.3±0.1        83.1±0.0        91.9±0.1
+n_hybrid              73.6±0.1        80.6±0.0        90.8±0.0       103.9±0.1
+n_x509                74.9±0.0        83.4±0.0        95.9±0.1       111.7±0.1
+n_x509_chain          76.2±0.1        86.3±0.0       100.8±0.1       119.4±0.0
+n_rpk                 74.7±0.1        82.8±0.0        94.8±0.1       110.0±0.1
+n_psk                 71.8±0.0        76.4±0.0        83.4±0.0        92.3±0.1
+n_sig                 71.6±0.1        76.8±0.0        84.6±0.0        94.6±0.1
+n_kem                 69.0±0.0        71.3±0.0        75.1±0.0        79.9±0.1
+stunnel_l5            71.6±0.0        76.2±0.0        83.1±0.0        92.1±0.1
+
+== storm: sw CPU ms (real OVS)
+                            20              45              80             125
+plain                      0±0             0±0             0±0             0±0
+n_classical               55±5           133±5           231±6          369±11
+n_hybrid                 143±9           315±9          536±18          886±34
+n_x509                  172±11          371±15          624±25         1045±53
+n_x509_chain            200±11          426±17          727±36         1196±49
+n_rpk                    153±8          325±17          545±24          915±36
+n_psk                     44±4           106±4           184±5           299±9
+n_sig                   122±13          270±11          462±18          758±33
+n_kem                     37±3            92±6           161±4           253±9
+stunnel_l5              207±11          450±14          758±25         1247±42
+-- storm sw CPU (family of 24)
+   ('n_kem', 20)                          vs n_rpk           -75.8%  pHolm=5.4e-12
+   ('n_kem', 45)                          vs n_rpk           -71.7%  pHolm=2.1e-10
+   ('n_kem', 80)                          vs n_rpk           -70.5%  pHolm=2.7e-10
+   ('n_kem', 125)                         vs n_rpk           -72.3%  pHolm=3.7e-11
+   ('n_kem', 20)                          vs n_psk           -15.9%  pHolm=0.0058
+   ('n_kem', 45)                          vs n_psk           -13.2%  pHolm=0.00074
+   ('n_kem', 80)                          vs n_psk           -12.5%  pHolm=2.3e-06
+   ('n_kem', 125)                         vs n_psk           -15.4%  pHolm=1.1e-06
+   ('n_kem', 20)                          vs n_x509          -78.5%  pHolm=6e-10
+   ('n_kem', 45)                          vs n_x509          -75.2%  pHolm=2.6e-12
+   ('n_kem', 80)                          vs n_x509          -74.2%  pHolm=1.1e-10
+   ('n_kem', 125)                         vs n_x509          -75.8%  pHolm=5.7e-10
+   ('n_sig', 20)                          vs n_rpk           -20.3%  pHolm=0.00074
+   ('n_sig', 45)                          vs n_rpk           -16.9%  pHolm=7.8e-05
+   ('n_sig', 80)                          vs n_rpk           -15.2%  pHolm=4.3e-05
+   ('n_sig', 125)                         vs n_rpk           -17.2%  pHolm=7.1e-06
+   ('n_sig', 20)                          vs n_psk          +177.3%  pHolm=5.4e-07
+   ('n_sig', 45)                          vs n_psk          +154.7%  pHolm=4.1e-11
+   ('n_sig', 80)                          vs n_psk          +151.1%  pHolm=1.6e-10
+   ('n_sig', 125)                         vs n_psk          +153.5%  pHolm=4e-10
+   ('n_sig', 20)                          vs n_x509          -29.1%  pHolm=1.6e-05
+   ('n_sig', 45)                          vs n_x509          -27.2%  pHolm=1.2e-08
+   ('n_sig', 80)                          vs n_x509          -26.0%  pHolm=2.5e-08
+   ('n_sig', 125)                         vs n_x509          -27.5%  pHolm=3.4e-07
+
+== storm: sw RSS MB
+                            20              45              80             125
+plain                  0.0±0.0         0.0±0.0         0.0±0.0         0.0±0.0
+n_classical           13.2±0.0        17.2±0.0        22.9±0.0        30.1±0.0
+n_hybrid              15.7±0.0        22.8±0.0        32.7±0.0        45.6±0.0
+n_x509                16.8±0.0        25.3±0.0        37.1±0.0        52.4±0.0
+n_x509_chain          18.1±0.0        28.3±0.0        42.4±0.0        60.6±0.0
+n_rpk                 16.7±0.0        25.0±0.0        36.6±0.0        51.5±0.0
+n_psk                 13.3±0.0        17.3±0.0        22.9±0.0        30.1±0.0
+n_sig                 13.4±0.0        18.5±0.0        25.7±0.0        35.0±0.1
+n_kem                 10.8±0.0        13.0±0.0        16.0±0.0        20.0±0.0
+stunnel_l5            13.8±0.0        18.5±0.0        25.1±0.0        33.6±0.0
+
+== arrival p50 ms
+                            10              30              60              90
+plain                  7.6±0.1         7.5±0.1         7.4±0.1         7.4±0.1
+n_classical           13.7±0.1        13.7±0.1        13.7±0.1        13.7±0.1
+n_hybrid              20.0±0.2        20.1±0.4        20.0±0.3        20.0±0.3
+n_x509                22.5±0.1        22.4±0.2        22.5±0.3        22.6±0.3
+n_x509_chain          27.7±0.3        27.6±0.4        27.7±0.4        27.7±0.4
+n_rpk                 20.5±0.4        20.0±0.2        19.8±0.2        20.3±0.3
+n_psk                 12.6±0.1        12.5±0.1        12.5±0.1        12.5±0.1
+n_sig                 18.8±0.4        18.4±0.4        18.5±0.2        18.7±0.3
+n_kem                 12.3±0.1        12.3±0.1        12.3±0.1        12.3±0.1
+stunnel_l5            21.7±0.3        21.3±0.3        21.4±0.3        21.4±0.3
+-- arrival p50 (family of 24)
+   ('n_kem', 10)                          vs n_rpk           -39.8%  pHolm=5.2e-12
+   ('n_kem', 30)                          vs n_rpk           -38.3%  pHolm=3.5e-19
+   ('n_kem', 60)                          vs n_rpk           -38.0%  pHolm=3.2e-14
+   ('n_kem', 90)                          vs n_rpk           -39.6%  pHolm=1.6e-13
+   ('n_kem', 10)                          vs n_psk            -2.0%  pHolm=0.00012
+   ('n_kem', 30)                          vs n_psk            -1.6%  pHolm=0.003
+   ('n_kem', 60)                          vs n_psk            -1.9%  pHolm=4.2e-05
+   ('n_kem', 90)                          vs n_psk            -2.1%  pHolm=0.0012
+   ('n_kem', 10)                          vs n_x509          -45.3%  pHolm=6.1e-22
+   ('n_kem', 30)                          vs n_x509          -45.0%  pHolm=8.5e-18
+   ('n_kem', 60)                          vs n_x509          -45.5%  pHolm=1.1e-13
+   ('n_kem', 90)                          vs n_x509          -45.6%  pHolm=2.9e-15
+   ('n_sig', 10)                          vs n_rpk            -8.0%  pHolm=7.1e-06
+   ('n_sig', 30)                          vs n_rpk            -7.9%  pHolm=4.2e-05
+   ('n_sig', 60)                          vs n_rpk            -6.6%  pHolm=2.4e-07
+   ('n_sig', 90)                          vs n_rpk            -8.1%  pHolm=3.4e-07
+   ('n_sig', 10)                          vs n_psk           +49.7%  pHolm=1e-10
+   ('n_sig', 30)                          vs n_psk           +46.9%  pHolm=4.2e-10
+   ('n_sig', 60)                          vs n_psk           +47.6%  pHolm=5.4e-13
+   ('n_sig', 90)                          vs n_psk           +49.1%  pHolm=6.1e-13
+   ('n_sig', 10)                          vs n_x509          -16.5%  pHolm=8e-10
+   ('n_sig', 30)                          vs n_x509          -17.8%  pHolm=1.7e-09
+   ('n_sig', 60)                          vs n_x509          -17.9%  pHolm=8.6e-14
+   ('n_sig', 90)                          vs n_x509          -17.2%  pHolm=3.6e-13
+
+== arrival p95 ms
+                            10              30              60              90
+plain                  8.0±0.2         7.9±0.1         7.8±0.1         7.9±0.2
+n_classical           15.0±0.2        14.6±0.1        14.9±0.3        14.6±0.2
+n_hybrid              25.6±0.7        25.0±0.7        25.2±0.8        24.4±0.5
+n_x509                28.4±1.2        27.4±1.1        27.1±0.7        27.5±0.8
+n_x509_chain          33.7±1.0        32.6±1.0        33.3±0.7        33.0±0.7
+n_rpk                 26.3±0.9        25.2±0.6        24.9±1.0        25.6±0.9
+n_psk                 13.7±0.2        13.5±0.2        13.5±0.2        13.5±0.3
+n_sig                 23.9±0.9        23.9±0.8        23.6±1.1        23.7±0.8
+n_kem                 13.4±0.2        13.4±0.3        13.2±0.1        13.2±0.3
+stunnel_l5            28.6±1.8        26.7±0.9        26.7±1.1        27.5±0.8
+
+== arrival ctrl CPU %
+                            10              30              60              90
+plain                  1.5±0.2         3.7±0.5         6.1±0.7         7.8±0.9
+n_classical            4.0±0.2        11.2±1.5        19.8±0.9        26.4±1.4
+n_hybrid               7.4±0.5        20.5±2.9        37.7±5.0        49.2±3.6
+n_x509                 8.2±0.7        22.7±3.1        40.9±2.6        54.8±3.4
+n_x509_chain           9.8±1.6        25.9±3.6        46.9±3.8        62.6±3.7
+n_rpk                  7.6±0.5        21.4±4.8        35.6±2.2        49.4±3.2
+n_psk                  3.6±0.2         9.6±1.2        16.6±1.4        22.2±1.6
+n_sig                  6.4±0.5        17.7±2.3        32.1±2.6        43.9±2.7
+n_kem                  3.4±0.2         8.8±1.2        15.5±1.2        20.3±1.8
+stunnel_l5             8.7±0.5        24.3±3.4        43.3±3.8        59.1±4.1
+
+== flood p50 ms
+                           300            1000            2000
+plain                3.58±0.02       3.49±0.06   309.40±128.50
+n_rpk                3.81±0.01       3.64±0.03   600.84±286.68
+n_psk                3.82±0.05       3.68±0.03   497.62±200.44
+n_sig                3.82±0.02       3.64±0.02    330.50±70.19
+n_kem                3.83±0.02       3.64±0.02   445.98±203.72
+stunnel_l5           3.82±0.02       3.74±0.05   341.67±119.36
+-- flood p50 (family of 12)
+   ('n_kem', 300)                         vs plain            +6.9%  pHolm=6.9e-12
+   ('n_kem', 1000)                        vs plain            +4.4%  pHolm=0.0026
+   ('n_kem', 300)                         vs n_rpk            +0.3%  pHolm=1  n.s.
+   ('n_kem', 1000)                        vs n_rpk            +0.0%  pHolm=1  n.s.
+   ('n_kem', 300)                         vs n_psk            +0.2%  pHolm=1  n.s.
+   ('n_kem', 1000)                        vs n_psk            -1.0%  pHolm=0.44  n.s.
+   ('n_sig', 300)                         vs plain            +6.9%  pHolm=1e-11
+   ('n_sig', 1000)                        vs plain            +4.4%  pHolm=0.0026
+   ('n_sig', 300)                         vs n_rpk            +0.3%  pHolm=1  n.s.
+   ('n_sig', 1000)                        vs n_rpk            +0.1%  pHolm=1  n.s.
+   ('n_sig', 300)                         vs n_psk            +0.1%  pHolm=1  n.s.
+   ('n_sig', 1000)                        vs n_psk            -0.9%  pHolm=0.49  n.s.
+-- flood p50: equivalence within 0.1 (family of 4)
+   ('n_kem', 300)                         vs n_rpk         +0.013  pHolm=8.2e-08 equivalent
+   ('n_kem', 1000)                        vs n_rpk         +0.001  pHolm=2e-05 equivalent
+   ('n_kem', 300)                         vs n_psk         +0.007  pHolm=0.001 equivalent
+   ('n_kem', 1000)                        vs n_psk         -0.035  pHolm=0.001 equivalent
+
+== flood delivered %
+                           300            1000            2000
+plain              100.00±0.00     100.00±0.00     100.00±0.00
+n_rpk              100.00±0.00     100.00±0.00     100.00±0.00
+n_psk              100.00±0.00     100.00±0.00     100.00±0.00
+n_sig              100.00±0.00     100.00±0.00     100.00±0.00
+n_kem              100.00±0.00     100.00±0.00     100.00±0.00
+stunnel_l5         100.00±0.00     100.00±0.00     100.00±0.00
+
+== flood ctrl CPU %
+                           300            1000            2000
+plain                 26.1±0.6        85.5±1.4       105.9±4.1
+n_rpk                 29.3±0.5        91.9±2.1       119.0±3.6
+n_psk                 30.0±1.6        94.7±1.5       117.4±3.6
+n_sig                 29.2±0.8        93.4±0.9       116.3±3.0
+n_kem                 29.6±0.7        92.8±0.8       115.6±2.9
+stunnel_l5            30.1±0.9        95.6±1.6       119.3±3.1
+
+== traffic analysis
+plain            acc 0.847 MI 2.23/2.32 sizes  368 bytes 458 matched 1500/1500
+n_rpk_pad0       acc 0.847 MI 2.23/2.32 sizes  368 bytes 480 matched 1500/1500
+n_rpk_pad256     acc 0.605 MI 1.34/2.32 sizes    5 bytes 606 matched 1500/1500
+n_rpk_pad1024    acc 0.411 MI 0.69/2.32 sizes    2 bytes 1235 matched 1500/1500
+n_rpk_pad2048    acc 0.226 MI 0.00/2.32 sizes    1 bytes 2069 matched 1500/1500
+n_sig_pad0       acc 0.847 MI 2.23/2.32 sizes  368 bytes 481 matched 1500/1500
+n_sig_pad256     acc 0.605 MI 1.34/2.32 sizes    5 bytes 606 matched 1500/1500
+n_sig_pad1024    acc 0.411 MI 0.69/2.32 sizes    2 bytes 1234 matched 1500/1500
+n_sig_pad2048    acc 0.226 MI 0.00/2.32 sizes    1 bytes 2068 matched 1500/1500
+
+== storm: median of the repetitions, and repetitions above 900 ms (lost SYN, 1 s TCP timer)
+mass reconnections that never completed (ranked last): none
+plain              18.8 (0)     35.5 (0)     59.1 (0)     91.9 (0)
+n_classical        26.2 (0)     46.5 (0)     74.3 (0)    111.2 (4)
+n_hybrid           34.7 (0)     57.9 (0)     86.1 (0)    128.4 (0)
+n_x509             38.9 (0)     62.1 (0)     95.7 (0)    130.2 (0)
+n_x509_chain       45.1 (0)     69.6 (0)    105.0 (0)    145.7 (0)
+n_rpk              36.6 (0)     58.9 (0)     88.2 (0)    131.6 (0)
+n_psk              24.6 (0)     44.9 (0)     73.0 (0)    108.8 (4)
+n_sig              34.5 (0)     55.1 (0)     80.4 (0)    124.7 (0)
+n_kem              24.1 (0)     43.8 (0)     71.1 (0)    113.5 (7)
+stunnel_l5         47.7 (0)     87.1 (0)    145.8 (0)    228.4 (0)
+-- storm time, Mann-Whitney, n_kem (family of 8)
+     20 switches vs n_rpk     24.1 against    36.6 ms   -34.0%  pHolm=5.4e-07
+     45 switches vs n_rpk     43.8 against    58.9 ms   -25.7%  pHolm=5.4e-07
+     80 switches vs n_rpk     71.1 against    88.2 ms   -19.4%  pHolm=5.4e-07
+     20 switches vs n_psk     24.1 against    24.6 ms    -1.9%  pHolm=0.43  n.s.
+    125 switches vs n_rpk    113.5 against   131.6 ms   -13.8%  pHolm=0.65  n.s.
+     80 switches vs n_psk     71.1 against    73.0 ms    -2.6%  pHolm=0.69  n.s.
+    125 switches vs n_psk    113.5 against   108.8 ms    +4.3%  pHolm=0.7  n.s.
+     45 switches vs n_psk     43.8 against    44.9 ms    -2.5%  pHolm=0.7  n.s.
+
+-- PLAN BULLET 1 AS ONE FAMILY (family of 102), n_kem and n_sig against n_psk and n_rpk
+   arrival p50     ('n_kem', 10)            vs n_psk     -2.0%  p=4.1e-05  pHolm=0.00095
+   arrival p50     ('n_kem', 10)            vs n_rpk    -39.8%  p=4e-13  pHolm=3e-11
+   arrival p50     ('n_kem', 30)            vs n_psk     -1.6%  p=0.003  pHolm=0.033
+   arrival p50     ('n_kem', 30)            vs n_rpk    -38.3%  p=1.5e-20  pHolm=1.5e-18
+   arrival p50     ('n_kem', 60)            vs n_psk     -1.9%  p=8.4e-06  pHolm=0.00024
+   arrival p50     ('n_kem', 60)            vs n_rpk    -38.0%  p=1.6e-15  pHolm=1.4e-13
+   arrival p50     ('n_kem', 90)            vs n_psk     -2.1%  p=0.00062  pHolm=0.0099
+   arrival p50     ('n_kem', 90)            vs n_rpk    -39.6%  p=9.2e-15  pHolm=7.9e-13
+   arrival p50     ('n_sig', 10)            vs n_psk    +49.7%  p=8.7e-12  pHolm=6e-10
+   arrival p50     ('n_sig', 10)            vs n_rpk     -8.0%  p=1.2e-06  pHolm=3.7e-05
+   arrival p50     ('n_sig', 30)            vs n_psk    +46.9%  p=3.8e-11  pHolm=2.2e-09
+   arrival p50     ('n_sig', 30)            vs n_rpk     -7.9%  p=8.8e-06  pHolm=0.00024
+   arrival p50     ('n_sig', 60)            vs n_psk    +47.6%  p=3.6e-14  pHolm=3e-12
+   arrival p50     ('n_sig', 60)            vs n_rpk     -6.6%  p=3e-08  pHolm=1.2e-06
+   arrival p50     ('n_sig', 90)            vs n_psk    +49.1%  p=4.3e-14  pHolm=3.5e-12
+   arrival p50     ('n_sig', 90)            vs n_rpk     -8.1%  p=4.8e-08  pHolm=1.9e-06
+   registration    ('n_kem', 0)             vs n_psk     -3.0%  p=0.028  pHolm=0.11  n.s.
+   registration    ('n_kem', 0)             vs n_rpk    -62.2%  p=4.3e-10  pHolm=2.1e-08
+   registration    ('n_kem', 10)            vs n_psk     -0.2%  p=0.28  pHolm=0.56  n.s.
+   registration    ('n_kem', 10)            vs n_rpk    -14.7%  p=1e-11  pHolm=6.8e-10
+   registration    ('n_kem', 100)           vs n_psk     -0.1%  p=0.028  pHolm=0.11  n.s.
+   registration    ('n_kem', 100)           vs n_rpk     -1.9%  p=1.1e-14  pHolm=9.3e-13
+   registration    ('n_kem', 2)             vs n_psk     -0.7%  p=0.3  pHolm=0.56  n.s.
+   registration    ('n_kem', 2)             vs n_rpk    -38.3%  p=2.6e-10  pHolm=1.3e-08
+   registration    ('n_kem', 50)            vs n_psk     -0.2%  p=0.014  pHolm=0.072  n.s.
+   registration    ('n_kem', 50)            vs n_rpk     -3.5%  p=1.9e-12  pHolm=1.4e-10
+   registration    ('n_sig', 0)             vs n_psk   +130.3%  p=2.4e-12  pHolm=1.7e-10
+   registration    ('n_sig', 0)             vs n_rpk    -10.4%  p=0.0017  pHolm=0.02
+   registration    ('n_sig', 10)            vs n_psk    +13.7%  p=6.3e-10  pHolm=3e-08
+   registration    ('n_sig', 10)            vs n_rpk     -2.7%  p=0.00091  pHolm=0.013
+   registration    ('n_sig', 100)           vs n_psk     +1.4%  p=3.9e-11  pHolm=2.2e-09
+   registration    ('n_sig', 100)           vs n_rpk     -0.4%  p=2.3e-05  pHolm=0.00057
+   registration    ('n_sig', 2)             vs n_psk    +49.7%  p=1.8e-10  pHolm=8.9e-09
+   registration    ('n_sig', 2)             vs n_rpk     -7.0%  p=0.0012  pHolm=0.015
+   registration    ('n_sig', 50)            vs n_psk     +2.7%  p=7.3e-14  pHolm=5.7e-12
+   registration    ('n_sig', 50)            vs n_rpk     -0.7%  p=3.1e-05  pHolm=0.00075
+   storm ctrl CPU  ('n_kem', 125)           vs n_psk     -6.6%  p=0.0035  pHolm=0.033
+   storm ctrl CPU  ('n_kem', 125)           vs n_rpk    -62.4%  p=1.9e-11  pHolm=1.2e-09
+   storm ctrl CPU  ('n_kem', 20)            vs n_psk    -15.4%  p=0.011  pHolm=0.072  n.s.
+   storm ctrl CPU  ('n_kem', 20)            vs n_rpk    -68.0%  p=7.7e-18  pHolm=7.2e-16
+   storm ctrl CPU  ('n_kem', 45)            vs n_psk     -9.6%  p=0.01  pHolm=0.072  n.s.
+   storm ctrl CPU  ('n_kem', 45)            vs n_rpk    -65.3%  p=5.7e-14  pHolm=4.5e-12
+   storm ctrl CPU  ('n_kem', 80)            vs n_psk     -6.0%  p=0.0032  pHolm=0.033
+   storm ctrl CPU  ('n_kem', 80)            vs n_rpk    -63.0%  p=9.6e-12  pHolm=6.5e-10
+   storm ctrl CPU  ('n_sig', 125)           vs n_psk   +117.3%  p=8.8e-16  pHolm=8e-14
+   storm ctrl CPU  ('n_sig', 125)           vs n_rpk    -12.4%  p=6.9e-05  pHolm=0.0014
+   storm ctrl CPU  ('n_sig', 20)            vs n_psk   +121.5%  p=2e-08  pHolm=8.3e-07
+   storm ctrl CPU  ('n_sig', 20)            vs n_rpk    -16.3%  p=0.00079  pHolm=0.012
+   storm ctrl CPU  ('n_sig', 45)            vs n_psk   +129.4%  p=2.3e-11  pHolm=1.5e-09
+   storm ctrl CPU  ('n_sig', 45)            vs n_rpk    -11.9%  p=0.00039  pHolm=0.0067
+   storm ctrl CPU  ('n_sig', 80)            vs n_psk   +124.8%  p=3.5e-14  pHolm=2.9e-12
+   storm ctrl CPU  ('n_sig', 80)            vs n_rpk    -11.6%  p=4.3e-05  pHolm=0.00095
+   storm sw CPU    ('n_kem', 125)           vs n_psk    -15.4%  p=1.2e-07  pHolm=4.5e-06
+   storm sw CPU    ('n_kem', 125)           vs n_rpk    -72.3%  p=1.7e-12  pHolm=1.3e-10
+   storm sw CPU    ('n_kem', 20)            vs n_psk    -15.9%  p=0.0058  pHolm=0.046
+   storm sw CPU    ('n_kem', 20)            vs n_rpk    -75.8%  p=2.4e-13  pHolm=1.8e-11
+   storm sw CPU    ('n_kem', 45)            vs n_psk    -13.2%  p=0.00026  pHolm=0.0047
+   storm sw CPU    ('n_kem', 45)            vs n_rpk    -71.7%  p=1.1e-11  pHolm=7.6e-10
+   storm sw CPU    ('n_kem', 80)            vs n_psk    -12.5%  p=2.9e-07  pHolm=9.5e-06
+   storm sw CPU    ('n_kem', 80)            vs n_rpk    -70.5%  p=1.6e-11  pHolm=1e-09
+   storm sw CPU    ('n_sig', 125)           vs n_psk   +153.5%  p=2.5e-11  pHolm=1.5e-09
+   storm sw CPU    ('n_sig', 125)           vs n_rpk    -17.2%  p=1e-06  pHolm=3.2e-05
+   storm sw CPU    ('n_sig', 20)            vs n_psk   +177.3%  p=5.4e-08  pHolm=2e-06
+   storm sw CPU    ('n_sig', 20)            vs n_rpk    -20.3%  p=0.00025  pHolm=0.0047
+   storm sw CPU    ('n_sig', 45)            vs n_psk   +154.7%  p=1.9e-12  pHolm=1.4e-10
+   storm sw CPU    ('n_sig', 45)            vs n_rpk    -16.9%  p=1.9e-05  pHolm=0.0005
+   storm sw CPU    ('n_sig', 80)            vs n_psk   +151.1%  p=8.5e-12  pHolm=5.9e-10
+   storm sw CPU    ('n_sig', 80)            vs n_rpk    -15.2%  p=8.7e-06  pHolm=0.00024

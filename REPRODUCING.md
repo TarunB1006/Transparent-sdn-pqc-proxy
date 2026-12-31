@@ -1,6 +1,40 @@
 # Reproducing the results
 
-All numbers in the paper come from the files in `evaluation/results/`.
+## Native proxy (current version)
+
+Needs OpenSSL 3.5 and, for the stunnel baseline, stunnel (build commands below), the Python packages
+of `requirements.txt`, Open vSwitch and Mininet. The formal models need Tamarin and Maude, the
+second-controller experiment ONOS 2.7.0 and JDK 11, all under `../opt`.
+
+```bash
+export PQC_OPT_DIR=$(realpath ../opt)
+make -C native OPENSSL=$PQC_OPT_DIR/openssl-3.5
+cd native && python3 test_native.py       # tests, no root needed
+bash formal/prove.sh                      # Tamarin proofs and negative controls
+```
+
+The recorded proof results are in `native/formal/prove_*.txt`. In `prove_final`, the well-formedness
+check of `pqsdn_psk` failed because of a naming problem. It was fixed, and `prove_psk_after_rename`
+holds the results of the corrected model.
+
+The experiments need root and an otherwise idle machine. `mn -c` is called, which stops every
+other Mininet network on the machine. `VENV` is the `bin` directory of the Python environment.
+
+| Script | Experiments | Output in `native/results/` |
+|---|---|---|
+| `run_v2.sh` | bytes, registration, mass reconnection, arrival, flood, attacks, fat tree | `main_v2/`, `threats_v2/`, `fattree_v2/` |
+| `run_burst.sh` | mass reconnection with the upstream window | `burst/` |
+| `bench_dpid.py`, `bench_keytheft.py` | datapath ID binding, stolen controller key | `dpid/`, `keytheft/` |
+| `run_hybrid_onos.sh` | hybrid key exchange, ONOS as second controller | `hybrid/`, `onos/` |
+
+Figures from the included results: `python3 analysis/make_figs_native.py burst fattree wire storm load flood`.
+
+---
+
+# Earlier Python prototype
+
+
+All numbers of the earlier version come from the files in `evaluation/results/`.
 `analysis/analysis.py` and `analysis/make_figs.py` recompute the reported
 statistics and figures from them. The commands below regenerate those files.
 

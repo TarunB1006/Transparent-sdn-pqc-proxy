@@ -1,0 +1,602 @@
+[
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 0,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 0,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 0,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 1,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 1,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 1,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 2,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 2,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 2,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 3,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 3,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 3,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 4,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 4,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 4,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 5,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 5,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 5,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 6,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 6,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 6,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 7,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 7,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 7,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 8,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 8,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 8,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 9,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 9,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 9,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 10,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 10,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 10,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 11,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 11,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 11,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 12,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 12,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 12,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 13,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 13,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 13,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 14,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 14,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 14,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 15,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 15,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 15,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 16,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 16,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 16,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 17,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 17,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 17,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 18,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 18,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 18,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "mode": "tls-psk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": true,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 19,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "mode": "native-kem",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 19,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "mode": "tls-rpk",
+  "legit_switch_ok": true,
+  "attacker_as_switch": false,
+  "attacker_as_controller": true,
+  "ctrl_log_refusal": true,
+  "trial": 19,
+  "order": 2,
+  "retried": false
+ }
+]

@@ -1,0 +1,123 @@
+theory pqsdn_v3_hybrid
+begin
+
+/* Symbolic model of the native-hybrid handshake (../PROTOCOL.md, suite 3): the
+   handshake of pqsdn_kem.spthy whose ephemeral exchange also contains X25519.
+   - Question: does a recorded session stay secret if ML-KEM falls later?
+   - Break_kem hands out the private key of any honest ML-KEM key pair, static or
+     ephemeral, and Break_dh the private exponent of any honest X25519 key.
+   - Authentication rests on ML-KEM alone, so a break of ML-KEM BEFORE the
+     session ends is excluded in the lemmas, a later one is not.
+   - Rekeying is not modelled here (see pqsdn_kem.spthy).
+   -D=NOX removes X25519 from the key derivation (negative control). */
+
+builtins: asymmetric-encryption, symmetric-encryption, hashing, diffie-hellman
+functions: kdf/2
+
+/* Proof search order only, as in pqsdn_kem.spthy. */
+tactic: confirmation
+presort: s
+prio:
+    regex "KU\( ~s1"
+prio:
+    regex "KU\( kdf\("
+
+rule Register:
+    [ Fr(~k) ] --> [ !Ltk($A, ~k), !Trusted($A, pk(~k)), !KemKey(~k), Out(pk(~k)) ]
+rule Reveal_ltk:
+    [ !Ltk(A, k) ] --[ Reveal(A) ]-> [ Out(k) ]
+rule Break_kem:
+    [ !KemKey(k) ] --[ BreakKem() ]-> [ Out(k) ]
+rule Break_dh:
+    [ !DhKey(x) ] --[ BreakDh() ]-> [ Out(x) ]
+
+rule S1:
+    let head = <'m1', ~n, pk(~e), 'g'^~x, h(pkC), aenc(~s1, pkC)>
+        m1   = <head, senc(h(pk(kS)), kdf(h(head), ~s1))>
+    in
+    [ Fr(~n), Fr(~e), Fr(~x), Fr(~s1), !Ltk(S, kS), !Trusted(C, pkC) ]
+  --[ StartS(S, C, ~s1) ]->
+    [ Out(m1), S1(S, C, ~e, ~x, ~s1, kS, m1), !KemKey(~e), !DhKey(~x) ]
+
+#ifdef NOX
+rule C1:
+    let head = <'m1', n, epk, X, h(pk(kC)), aenc(s1, pk(kC))>
+        m1   = <head, senc(h(pkS), kdf(h(head), s1))>
+        body = <~nc, aenc(~s2, epk), 'g'^~y, aenc(~s3, pkS)>
+        th   = h(<m1, body>)
+        k    = kdf(th, <s1, ~s2, ~s3>)
+    in
+    [ In(m1), Fr(~nc), Fr(~s2), Fr(~s3), Fr(~y), !Ltk(C, kC), !Trusted(S, pkS) ]
+  --[ RunningC(C, <th, k>) ]->
+    [ Out(<body, kdf(k, 'confirm')>), C1(C, S, th, k), !DhKey(~y) ]
+
+rule S2:
+    let body = <nc, aenc(s2, pk(~e)), Y, aenc(s3, pk(kS))>
+        th   = h(<m1, body>)
+        k    = kdf(th, <s1, s2, s3>)
+    in
+    [ S1(S, C, ~e, ~x, s1, kS, m1), In(<body, kdf(k, 'confirm')>) ]
+  --[ CommitS(S, C, <th, k>), RunningS(S, <th, k>) ]->
+    [ Out(senc('auth', <k, 'c2s'>)) ]
+#else
+rule C1:
+    let head = <'m1', n, epk, X, h(pk(kC)), aenc(s1, pk(kC))>
+        m1   = <head, senc(h(pkS), kdf(h(head), s1))>
+        body = <~nc, aenc(~s2, epk), 'g'^~y, aenc(~s3, pkS)>
+        th   = h(<m1, body>)
+        k    = kdf(th, <s1, ~s2, X^~y, ~s3>)
+    in
+    [ In(m1), Fr(~nc), Fr(~s2), Fr(~s3), Fr(~y), !Ltk(C, kC), !Trusted(S, pkS) ]
+  --[ RunningC(C, <th, k>) ]->
+    [ Out(<body, kdf(k, 'confirm')>), C1(C, S, th, k), !DhKey(~y) ]
+
+rule S2:
+    let body = <nc, aenc(s2, pk(~e)), Y, aenc(s3, pk(kS))>
+        th   = h(<m1, body>)
+        k    = kdf(th, <s1, s2, Y^~x, s3>)
+    in
+    [ S1(S, C, ~e, ~x, s1, kS, m1), In(<body, kdf(k, 'confirm')>) ]
+  --[ CommitS(S, C, <th, k>), RunningS(S, <th, k>) ]->
+    [ Out(senc('auth', <k, 'c2s'>)) ]
+#endif
+
+rule C2:
+    [ C1(C, S, th, k), In(senc('auth', <k, 'c2s'>)) ]
+  --[ CommitC(C, S, <th, k>) ]->
+    [ ]
+
+lemma executable: exists-trace
+  "Ex S C t #i #j. CommitS(S,C,t)@i & CommitC(C,S,t)@j
+     & not (Ex A #r. Reveal(A)@r) & not (Ex #r. BreakKem()@r) & not (Ex #r. BreakDh()@r)"
+
+/* Helper: only the pinned controller learns the first secret. */
+lemma first_secret [reuse]:
+  "All S C s #i #j. StartS(S,C,s)@i & KU(s)@j
+     ==> (Ex #r. Reveal(C)@r & #r < #j) | (Ex #r. BreakKem()@r & #r < #j)"
+
+lemma unique_switch [reuse]:
+  "All S C S2 C2 t #i #j. CommitS(S,C,t)@i & CommitS(S2,C2,t)@j ==> #i = #j"
+
+/* After a session has ended, its key stays secret although long-term keys leak
+   and ONE of the two problems is broken. Both must fall. */
+lemma secrecy_switch:
+  "All S C th k #i #j. CommitS(S,C,<th,k>)@i & K(k)@j
+     ==> (Ex #r. Reveal(C)@r & #r < #i) | (Ex #r. BreakKem()@r & #r < #i)
+       | (Ex #r #s. BreakKem()@r & BreakDh()@s)"
+lemma secrecy_controller:
+  "All S C th k #i #j. CommitC(C,S,<th,k>)@i & K(k)@j
+     ==> (Ex #r. Reveal(S)@r & #r < #i) | (Ex #r. BreakKem()@r & #r < #i)
+       | (Ex #r #s. BreakKem()@r & BreakDh()@s)"
+
+/* Authentication does not depend on X25519 at all. */
+lemma agreement_switch [heuristic={confirmation}]:
+  "All S C t #i. CommitS(S,C,t)@i
+     ==> (Ex #j. RunningC(C,t)@j & #j < #i)
+       | (Ex #r. Reveal(C)@r & #r < #i) | (Ex #r. BreakKem()@r & #r < #i)"
+lemma agreement_controller:
+  "All S C t #i. CommitC(C,S,t)@i
+     ==> (Ex #j. RunningS(S,t)@j & #j < #i
+            & not (Ex S2 C2 #i2. CommitC(C2,S2,t)@i2 & not (#i2 = #i)))
+       | (Ex #r. Reveal(S)@r & #r < #i) | (Ex #r. BreakKem()@r & #r < #i)"
+
+end

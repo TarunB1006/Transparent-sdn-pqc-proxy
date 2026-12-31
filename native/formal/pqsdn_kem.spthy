@@ -1,0 +1,144 @@
+theory pqsdn_v3_kem
+begin
+
+/* Symbolic model of the signature-free native-kem handshake and one rekeying (../PROTOCOL.md).
+   - The network is the Dolev-Yao adversary. Long-term keys can be revealed.
+   - ML-KEM is modelled as public-key encryption of a fresh secret, so implicit
+     rejection and re-encapsulation attacks are outside the model.
+   - AEAD records are modelled as symmetric encryption. Sequence numbers,
+     truncation and the record length are outside the model.
+   - Any agent may act in both roles with the same long-term key.
+   -D=NOPIN removes the check that the controller key is trusted. */
+
+builtins: asymmetric-encryption, symmetric-encryption, hashing
+functions: kdf/2
+
+/* Proof search order only, no effect on the statements: look at the controller's
+   confirmation value and at the secrets inside it before anything else. */
+tactic: confirmation
+presort: s
+prio:
+    regex "KU\( ~s1"
+prio:
+    regex "KU\( kdf\("
+
+rule Register:
+    [ Fr(~k) ] --> [ !Ltk($A, ~k), !Trusted($A, pk(~k)), Out(pk(~k)) ]
+rule Reveal_ltk:
+    [ !Ltk(A, k) ] --[ Reveal(A) ]-> [ Out(k) ]
+
+/* ss1 authenticates the controller, ss3 the switch, ephemeral ss2 gives
+   forward secrecy. No signatures. */
+#ifdef NOPIN
+rule S1:
+    let head = <'m1', ~n, pk(~e), h(pkC), aenc(~s1, pkC)>
+        m1   = <head, senc(h(pk(kS)), kdf(h(head), ~s1))>
+    in
+    [ Fr(~n), Fr(~e), Fr(~sid), Fr(~s1), !Ltk(S, kS)
+    , In(pkC), !Trusted(C, other)
+    ]
+  --[ StartS(S, C, ~s1) ]->
+    [ Out(m1), S1(S, C, ~sid, ~e, ~s1, kS, m1) ]
+#else
+rule S1:
+    let head = <'m1', ~n, pk(~e), h(pkC), aenc(~s1, pkC)>
+        m1   = <head, senc(h(pk(kS)), kdf(h(head), ~s1))>
+    in
+    [ Fr(~n), Fr(~e), Fr(~sid), Fr(~s1), !Ltk(S, kS)
+    , !Trusted(C, pkC)
+    ]
+  --[ StartS(S, C, ~s1) ]->
+    [ Out(m1), S1(S, C, ~sid, ~e, ~s1, kS, m1) ]
+#endif
+
+rule C1:
+    let head = <'m1', n, epk, h(pk(kC)), aenc(s1, pk(kC))>
+        m1   = <head, senc(h(pkS), kdf(h(head), s1))>
+        body = <~nc, aenc(~s2, epk), aenc(~s3, pkS)>
+        th   = h(<m1, body>)
+        k    = kdf(th, <s1, ~s2, ~s3>)
+    in
+    [ In(m1), Fr(~nc), Fr(~s2), Fr(~s3), Fr(~sid), !Ltk(C, kC), !Trusted(S, pkS) ]
+  --[ RunningC(C, <th, k>) ]->
+    [ Out(<body, kdf(k, 'confirm')>), C1(C, S, ~sid, th, k) ]
+
+rule S2:
+    let body = <nc, aenc(s2, pk(~e)), aenc(s3, pk(kS))>
+        th   = h(<m1, body>)
+        k    = kdf(th, <s1, s2, s3>)
+    in
+    [ S1(S, C, ~sid, ~e, s1, kS, m1), In(<body, kdf(k, 'confirm')>) ]
+  --[ CommitS(S, C, <th, k>), RunningS(S, <th, k>) ]->
+    [ Out(senc('auth', <k, 'c2s'>)), S2(S, C, ~sid, k), !Chain(k) ]
+
+rule C2:
+    [ C1(C, S, ~sid, th, k), In(senc('auth', <k, 'c2s'>)) ]
+  --[ CommitC(C, S, <th, k>) ]->
+    [ C2(C, S, ~sid, k) ]
+
+/* Rekeying: a fresh ML-KEM exchange inside the channel. */
+rule S_rekey1:
+    [ S2(S, C, ~sid, k), Fr(~e2) ]
+    --> [ Out(senc(<'rekey1', pk(~e2)>, <k, 'c2s'>)), S3(S, C, ~sid, k, ~e2) ]
+rule C_rekey2:
+    let ct = aenc(~s2, epk)
+        k2 = kdf(<'rekey', h(<epk, ct>)>, kdf(k, ~s2)) in
+    [ C2(C, S, ~sid, k), In(senc(<'rekey1', epk>, <k, 'c2s'>)), Fr(~s2) ]
+  --[ RekeyC(C, S, k, k2) ]->
+    [ Out(senc(<'rekey2', ct>, <k, 's2c'>)) ]
+rule S_rekey3:
+    let ct = aenc(s2, pk(~e2))
+        k2 = kdf(<'rekey', h(<pk(~e2), ct>)>, kdf(k, s2)) in
+    [ S3(S, C, ~sid, k, ~e2), In(senc(<'rekey2', ct>, <k, 's2c'>)) ]
+  --[ RekeyS(S, C, k, k2) ]-> [ ]
+rule Reveal_chain:
+    [ !Chain(k) ] --[ RevealChain(k) ]-> [ Out(k) ]
+
+lemma executable: exists-trace
+  "Ex S C t k k2 #i #j #l. CommitS(S,C,t)@i & CommitC(C,S,t)@j & RekeyS(S,C,k,k2)@l
+     & not (Ex A #r. Reveal(A)@r) & not (Ex x #r. RevealChain(x)@r)"
+
+#ifdef NOPIN
+/* Negative control: without the pin an attacker who reveals no key and never
+   involves a real controller learns the key of a switch session. This trace
+   violates secrecy_switch and agreement_switch. */
+lemma attack_without_pin: exists-trace
+  "Ex S C th k #i #j. CommitS(S,C,<th,k>)@i & K(k)@j
+     & not (Ex A #r. Reveal(A)@r) & not (Ex x #r. RevealChain(x)@r)
+     & not (Ex A t #r. RunningC(A,t)@r)"
+#else
+/* Helper: only the pinned controller learns the first secret. KU is Tamarin's
+   internal attacker knowledge, which lets later proofs apply this lemma. */
+lemma first_secret [reuse]:
+  "All S C s #i #j. StartS(S,C,s)@i & KU(s)@j ==> (Ex #r. Reveal(C)@r & #r < #j)"
+#endif
+
+lemma unique_switch [reuse]:
+  "All S C S2 C2 t #i #j. CommitS(S,C,t)@i & CommitS(S2,C2,t)@j ==> #i = #j"
+
+/* Keys stay secret unless the PEER's key leaked BEFORE the session finished.
+   This covers forward secrecy and key-compromise impersonation. */
+lemma secrecy_switch:
+  "All S C th k #i #j. CommitS(S,C,<th,k>)@i & K(k)@j
+     ==> (Ex #r. Reveal(C)@r & #r < #i) | (Ex #r. RevealChain(k)@r)"
+lemma secrecy_controller:
+  "All S C th k #i #j. CommitC(C,S,<th,k>)@i & K(k)@j
+     ==> (Ex #r. Reveal(S)@r & #r < #i) | (Ex #r. RevealChain(k)@r)"
+
+/* Injective agreement on the transcript and the key. */
+/* Split into two lemmas to help the prover; together they are injective agreement. */
+lemma agreement_switch [heuristic={confirmation}]:
+  "All S C t #i. CommitS(S,C,t)@i
+     ==> (Ex #j. RunningC(C,t)@j & #j < #i) | (Ex #r. Reveal(C)@r & #r < #i)"
+lemma agreement_controller:
+  "All S C t #i. CommitC(C,S,t)@i
+     ==> (Ex #j. RunningS(S,t)@j & #j < #i
+            & not (Ex S2 C2 #i2. CommitC(C2,S2,t)@i2 & not (#i2 = #i)))
+       | (Ex #r. Reveal(S)@r & #r < #i)"
+
+/* A chain key that leaks only AFTER rekeying does not expose the new key. */
+lemma rekey_heals [heuristic={confirmation}]:
+  "All S C k k2 #i #j. RekeyS(S,C,k,k2)@i & K(k2)@j
+     ==> (Ex #r. Reveal(C)@r & #r < #i) | (Ex #r. RevealChain(k)@r & #r < #i)"
+
+end

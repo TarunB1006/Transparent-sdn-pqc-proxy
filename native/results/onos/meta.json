@@ -1,0 +1,13 @@
+{
+ "minutes": {
+  "compat": 5.5,
+  "storm": 40.2,
+  "dpid": 37.0
+ },
+ "proxy_sha256": "0cf23f0e9494df4925c80f37d27bbaf3b21f5fd1d3e86af8efa7418df0f0f3f4",
+ "pilot": false,
+ "onos": "2.7.0",
+ "java_opts": "-Xms2G -Xmx2G -XX:+UseG1GC -Dkaraf.log.console=INFO -Dds.lock.timeout.milliseconds=10000 -Djdk.util.zip.disableZip64ExtraFieldValidation=true",
+ "apps": "openflow-base,hostprovider,fwd",
+ "failed": []
+}

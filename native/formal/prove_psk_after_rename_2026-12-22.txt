@@ -1,0 +1,7 @@
+ok   pqsdn_psk pinned   agreement_controller_both (all-traces): verified (8 steps) [1 s]
+ok   pqsdn_psk pinned   agreement_switch_both (all-traces): verified (15 steps) [1 s]
+ok   pqsdn_psk pinned   agreement_switch_kci (all-traces): falsified - found trace (10 steps) [2 s]
+ok   pqsdn_psk pinned   secrecy_controller (all-traces): verified (14 steps) [2 s]
+ok   pqsdn_psk pinned   agreement_controller_kci (all-traces): falsified - found trace (13 steps) [2 s]
+ok   pqsdn_psk pinned   executable (exists-trace): verified (11 steps) [2 s]
+ok   pqsdn_psk wellformed

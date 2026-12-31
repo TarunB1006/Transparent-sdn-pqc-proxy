@@ -1,0 +1,61 @@
+rows 200 lost pings 0 runs with a missing switch 0
+
+== rtt_ms mean ± 95% interval
+k                 plain             n_rpk             n_sig             n_kem         n_kem_cap
+4           0.057±0.002       0.060±0.002       0.061±0.005       0.062±0.005       0.056±0.005
+6           0.063±0.004       0.069±0.007       0.069±0.006       0.063±0.005       0.064±0.003
+8           0.073±0.016       0.071±0.010       0.075±0.011       0.065±0.009       0.073±0.014
+10          0.064±0.006       0.064±0.006       0.077±0.016       0.072±0.017       0.067±0.013
+  k=4  n_rpk      diff +0.003  Welch pHolm=0.36  TOST pHolm=4.1e-17 equivalent
+  k=4  n_sig      diff +0.004  Welch pHolm=1  TOST pHolm=4.4e-09 equivalent
+  k=4  n_kem      diff +0.005  Welch pHolm=0.67  TOST pHolm=1.7e-09 equivalent
+  k=4  n_kem_cap  diff -0.000  Welch pHolm=1  TOST pHolm=3.7e-10 equivalent
+  k=6  n_rpk      diff +0.006  Welch pHolm=1  TOST pHolm=1.9e-08 equivalent
+  k=6  n_sig      diff +0.007  Welch pHolm=0.78  TOST pHolm=1.7e-09 equivalent
+  k=6  n_kem      diff +0.000  Welch pHolm=1  TOST pHolm=1.4e-11 equivalent
+  k=6  n_kem_cap  diff +0.001  Welch pHolm=1  TOST pHolm=1.7e-12 equivalent
+  k=8  n_rpk      diff -0.002  Welch pHolm=1  TOST pHolm=9.5e-05 equivalent
+  k=8  n_sig      diff +0.002  Welch pHolm=1  TOST pHolm=9.5e-05 equivalent
+  k=8  n_kem      diff -0.007  Welch pHolm=1  TOST pHolm=0.00017 equivalent
+  k=8  n_kem_cap  diff +0.000  Welch pHolm=1  TOST pHolm=0.00011 equivalent
+  k=10 n_rpk      diff -0.000  Welch pHolm=1  TOST pHolm=5.8e-10 equivalent
+  k=10 n_sig      diff +0.013  Welch pHolm=1  TOST pHolm=0.00025 equivalent
+  k=10 n_kem      diff +0.008  Welch pHolm=1  TOST pHolm=0.00025 equivalent
+  k=10 n_kem_cap  diff +0.003  Welch pHolm=1  TOST pHolm=2.5e-05 equivalent
+
+== iperf_mbps mean ± 95% interval
+k                 plain             n_rpk             n_sig             n_kem         n_kem_cap
+4          95.550±0.070      95.590±0.079      95.530±0.101      95.440±0.239      95.530±0.126
+6          95.440±0.162      95.480±0.138      95.480±0.100      95.220±0.429      95.220±0.254
+8          93.960±3.560      95.440±0.222      95.430±0.226      95.490±0.152      95.550±0.051
+10         95.490±0.079      95.550±0.091      95.540±0.152      95.400±0.211      95.590±0.071
+  k=4  n_rpk      diff +0.040  Welch pHolm=1  TOST pHolm=5.9e-13 equivalent
+  k=4  n_sig      diff -0.020  Welch pHolm=1  TOST pHolm=3.3e-11 equivalent
+  k=4  n_kem      diff -0.110  Welch pHolm=1  TOST pHolm=2.7e-05 equivalent
+  k=4  n_kem_cap  diff -0.020  Welch pHolm=1  TOST pHolm=2.2e-09 equivalent
+  k=6  n_rpk      diff +0.040  Welch pHolm=1  TOST pHolm=4.3e-08 equivalent
+  k=6  n_sig      diff +0.040  Welch pHolm=1  TOST pHolm=4.3e-08 equivalent
+  k=6  n_kem      diff -0.220  Welch pHolm=1  TOST pHolm=0.0062 equivalent
+  k=6  n_kem_cap  diff -0.220  Welch pHolm=1  TOST pHolm=8.8e-05 equivalent
+  k=8  n_rpk      diff +1.480  Welch pHolm=1  TOST pHolm=1 NOT SHOWN
+  k=8  n_sig      diff +1.470  Welch pHolm=1  TOST pHolm=1 NOT SHOWN
+  k=8  n_kem      diff +1.530  Welch pHolm=1  TOST pHolm=1 NOT SHOWN
+  k=8  n_kem_cap  diff +1.590  Welch pHolm=1  TOST pHolm=1 NOT SHOWN
+  k=10 n_rpk      diff +0.060  Welch pHolm=1  TOST pHolm=7.9e-12 equivalent
+  k=10 n_sig      diff +0.050  Welch pHolm=1  TOST pHolm=4.1e-08 equivalent
+  k=10 n_kem      diff -0.090  Welch pHolm=1  TOST pHolm=5.2e-06 equivalent
+  k=10 n_kem_cap  diff +0.100  Welch pHolm=0.75  TOST pHolm=1.8e-12 equivalent
+
+== ctrl_cpu_s mean ± 95% interval
+k                 plain             n_rpk             n_sig             n_kem         n_kem_cap
+4           0.460±0.018       0.701±0.019       0.662±0.014       0.582±0.022       0.597±0.012
+6           0.883±0.040       1.426±0.029       1.343±0.038       1.170±0.031       1.187±0.031
+8           1.608±0.081       2.593±0.091       2.415±0.062       2.013±0.076       2.027±0.049
+10          3.208±0.121       4.681±0.146       4.425±0.077       3.963±0.107       4.194±0.144
+
+== sw_cpu_s mean ± 95% interval
+k                 plain             n_rpk             n_sig             n_kem         n_kem_cap
+4           0.000±0.000       0.239±0.011       0.213±0.008       0.134±0.006       0.135±0.004
+6           0.000±0.000       0.519±0.015       0.462±0.011       0.285±0.009       0.281±0.009
+8           0.000±0.000       0.916±0.026       0.777±0.025       0.449±0.015       0.449±0.015
+10          0.000±0.000       1.420±0.034       1.209±0.041       0.733±0.018       0.750±0.019

@@ -1,0 +1,902 @@
+[
+ {
+  "config": "n_rpk",
+  "rep": 0,
+  "bytes_up": 10589,
+  "bytes_down": 10776,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h",
+  "rep": 0,
+  "bytes_up": 3017,
+  "bytes_down": 2880,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "config": "n_rpk_h",
+  "rep": 0,
+  "bytes_up": 10686,
+  "bytes_down": 11150,
+  "segs_up": 11,
+  "segs_down": 11,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 0,
+  "bytes_up": 128,
+  "bytes_down": 112,
+  "segs_up": 3,
+  "segs_down": 4,
+  "order": 3,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h768",
+  "rep": 0,
+  "bytes_up": 2568,
+  "bytes_down": 2335,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 4,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 0,
+  "bytes_up": 4360,
+  "bytes_down": 3752,
+  "segs_up": 7,
+  "segs_down": 5,
+  "order": 5,
+  "retried": false
+ },
+ {
+  "config": "n_x509_h",
+  "rep": 0,
+  "bytes_up": 15538,
+  "bytes_down": 16014,
+  "segs_up": 14,
+  "segs_down": 14,
+  "order": 6,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 0,
+  "bytes_up": 2920,
+  "bytes_down": 2783,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 7,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 0,
+  "bytes_up": 4392,
+  "bytes_down": 3784,
+  "segs_up": 7,
+  "segs_down": 5,
+  "order": 8,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 1,
+  "bytes_up": 10589,
+  "bytes_down": 10776,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 1,
+  "bytes_up": 4392,
+  "bytes_down": 3784,
+  "segs_up": 7,
+  "segs_down": 5,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "config": "n_rpk_h",
+  "rep": 1,
+  "bytes_up": 10686,
+  "bytes_down": 10873,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h",
+  "rep": 1,
+  "bytes_up": 3017,
+  "bytes_down": 3157,
+  "segs_up": 6,
+  "segs_down": 5,
+  "order": 3,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 1,
+  "bytes_up": 2920,
+  "bytes_down": 2783,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 4,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h768",
+  "rep": 1,
+  "bytes_up": 2568,
+  "bytes_down": 2335,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 5,
+  "retried": false
+ },
+ {
+  "config": "n_x509_h",
+  "rep": 1,
+  "bytes_up": 15538,
+  "bytes_down": 15737,
+  "segs_up": 14,
+  "segs_down": 13,
+  "order": 6,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 1,
+  "bytes_up": 128,
+  "bytes_down": 112,
+  "segs_up": 3,
+  "segs_down": 4,
+  "order": 7,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 1,
+  "bytes_up": 4360,
+  "bytes_down": 3752,
+  "segs_up": 7,
+  "segs_down": 5,
+  "order": 8,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 2,
+  "bytes_up": 4392,
+  "bytes_down": 3784,
+  "segs_up": 7,
+  "segs_down": 5,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h",
+  "rep": 2,
+  "bytes_up": 3017,
+  "bytes_down": 2880,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 2,
+  "bytes_up": 4360,
+  "bytes_down": 3752,
+  "segs_up": 7,
+  "segs_down": 5,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 2,
+  "bytes_up": 128,
+  "bytes_down": 112,
+  "segs_up": 3,
+  "segs_down": 4,
+  "order": 3,
+  "retried": false
+ },
+ {
+  "config": "n_rpk_h",
+  "rep": 2,
+  "bytes_up": 10686,
+  "bytes_down": 10873,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 4,
+  "retried": false
+ },
+ {
+  "config": "n_x509_h",
+  "rep": 2,
+  "bytes_up": 15538,
+  "bytes_down": 15737,
+  "segs_up": 14,
+  "segs_down": 13,
+  "order": 5,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 2,
+  "bytes_up": 10589,
+  "bytes_down": 10776,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 6,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h768",
+  "rep": 2,
+  "bytes_up": 2568,
+  "bytes_down": 2335,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 7,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 2,
+  "bytes_up": 2920,
+  "bytes_down": 2783,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 8,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 3,
+  "bytes_up": 10589,
+  "bytes_down": 10776,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 3,
+  "bytes_up": 4360,
+  "bytes_down": 4028,
+  "segs_up": 7,
+  "segs_down": 6,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "config": "n_x509_h",
+  "rep": 3,
+  "bytes_up": 15538,
+  "bytes_down": 15737,
+  "segs_up": 14,
+  "segs_down": 13,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h768",
+  "rep": 3,
+  "bytes_up": 2568,
+  "bytes_down": 2335,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 3,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 3,
+  "bytes_up": 4392,
+  "bytes_down": 3784,
+  "segs_up": 7,
+  "segs_down": 5,
+  "order": 4,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 3,
+  "bytes_up": 128,
+  "bytes_down": 112,
+  "segs_up": 3,
+  "segs_down": 4,
+  "order": 5,
+  "retried": false
+ },
+ {
+  "config": "n_rpk_h",
+  "rep": 3,
+  "bytes_up": 10686,
+  "bytes_down": 10873,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 6,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h",
+  "rep": 3,
+  "bytes_up": 3017,
+  "bytes_down": 2880,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 7,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 3,
+  "bytes_up": 2920,
+  "bytes_down": 2783,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 8,
+  "retried": false
+ },
+ {
+  "config": "n_rpk_h",
+  "rep": 4,
+  "bytes_up": 10686,
+  "bytes_down": 10873,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "config": "n_x509_h",
+  "rep": 4,
+  "bytes_up": 15538,
+  "bytes_down": 16014,
+  "segs_up": 14,
+  "segs_down": 14,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h",
+  "rep": 4,
+  "bytes_up": 3017,
+  "bytes_down": 2880,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 4,
+  "bytes_up": 4392,
+  "bytes_down": 4060,
+  "segs_up": 7,
+  "segs_down": 6,
+  "order": 3,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 4,
+  "bytes_up": 128,
+  "bytes_down": 112,
+  "segs_up": 3,
+  "segs_down": 4,
+  "order": 4,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 4,
+  "bytes_up": 4360,
+  "bytes_down": 4028,
+  "segs_up": 7,
+  "segs_down": 6,
+  "order": 5,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 4,
+  "bytes_up": 2920,
+  "bytes_down": 2783,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 6,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h768",
+  "rep": 4,
+  "bytes_up": 2568,
+  "bytes_down": 2335,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 7,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 4,
+  "bytes_up": 10589,
+  "bytes_down": 10776,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 8,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 5,
+  "bytes_up": 4360,
+  "bytes_down": 4028,
+  "segs_up": 7,
+  "segs_down": 6,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 5,
+  "bytes_up": 10589,
+  "bytes_down": 10776,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 5,
+  "bytes_up": 4392,
+  "bytes_down": 3784,
+  "segs_up": 7,
+  "segs_down": 5,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h768",
+  "rep": 5,
+  "bytes_up": 2568,
+  "bytes_down": 2335,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 3,
+  "retried": false
+ },
+ {
+  "config": "n_rpk_h",
+  "rep": 5,
+  "bytes_up": 10686,
+  "bytes_down": 11150,
+  "segs_up": 11,
+  "segs_down": 11,
+  "order": 4,
+  "retried": false
+ },
+ {
+  "config": "n_x509_h",
+  "rep": 5,
+  "bytes_up": 15538,
+  "bytes_down": 15737,
+  "segs_up": 14,
+  "segs_down": 13,
+  "order": 5,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 5,
+  "bytes_up": 128,
+  "bytes_down": 112,
+  "segs_up": 3,
+  "segs_down": 4,
+  "order": 6,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 5,
+  "bytes_up": 2920,
+  "bytes_down": 2783,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 7,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h",
+  "rep": 5,
+  "bytes_up": 3017,
+  "bytes_down": 2880,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 8,
+  "retried": false
+ },
+ {
+  "config": "n_x509_h",
+  "rep": 6,
+  "bytes_up": 15538,
+  "bytes_down": 16014,
+  "segs_up": 14,
+  "segs_down": 14,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 6,
+  "bytes_up": 4392,
+  "bytes_down": 3784,
+  "segs_up": 7,
+  "segs_down": 5,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h768",
+  "rep": 6,
+  "bytes_up": 2568,
+  "bytes_down": 2335,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "config": "n_rpk_h",
+  "rep": 6,
+  "bytes_up": 10686,
+  "bytes_down": 10873,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 3,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 6,
+  "bytes_up": 10589,
+  "bytes_down": 10776,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 4,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 6,
+  "bytes_up": 128,
+  "bytes_down": 112,
+  "segs_up": 3,
+  "segs_down": 4,
+  "order": 5,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 6,
+  "bytes_up": 4360,
+  "bytes_down": 4028,
+  "segs_up": 7,
+  "segs_down": 6,
+  "order": 6,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h",
+  "rep": 6,
+  "bytes_up": 3017,
+  "bytes_down": 2880,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 7,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 6,
+  "bytes_up": 2920,
+  "bytes_down": 2783,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 8,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h",
+  "rep": 7,
+  "bytes_up": 3017,
+  "bytes_down": 2880,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 7,
+  "bytes_up": 4392,
+  "bytes_down": 3784,
+  "segs_up": 7,
+  "segs_down": 5,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 7,
+  "bytes_up": 2920,
+  "bytes_down": 2783,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 7,
+  "bytes_up": 10589,
+  "bytes_down": 10776,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 3,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 7,
+  "bytes_up": 128,
+  "bytes_down": 112,
+  "segs_up": 3,
+  "segs_down": 4,
+  "order": 4,
+  "retried": false
+ },
+ {
+  "config": "n_x509_h",
+  "rep": 7,
+  "bytes_up": 15538,
+  "bytes_down": 16014,
+  "segs_up": 14,
+  "segs_down": 14,
+  "order": 5,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h768",
+  "rep": 7,
+  "bytes_up": 2568,
+  "bytes_down": 2335,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 6,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 7,
+  "bytes_up": 4360,
+  "bytes_down": 3752,
+  "segs_up": 7,
+  "segs_down": 5,
+  "order": 7,
+  "retried": false
+ },
+ {
+  "config": "n_rpk_h",
+  "rep": 7,
+  "bytes_up": 10686,
+  "bytes_down": 10873,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 8,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 8,
+  "bytes_up": 4392,
+  "bytes_down": 3784,
+  "segs_up": 7,
+  "segs_down": 5,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "config": "n_rpk_h",
+  "rep": 8,
+  "bytes_up": 10686,
+  "bytes_down": 10873,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 8,
+  "bytes_up": 2920,
+  "bytes_down": 2783,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 8,
+  "bytes_up": 128,
+  "bytes_down": 112,
+  "segs_up": 3,
+  "segs_down": 4,
+  "order": 3,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 8,
+  "bytes_up": 4360,
+  "bytes_down": 3752,
+  "segs_up": 7,
+  "segs_down": 5,
+  "order": 4,
+  "retried": false
+ },
+ {
+  "config": "n_x509_h",
+  "rep": 8,
+  "bytes_up": 15538,
+  "bytes_down": 16014,
+  "segs_up": 14,
+  "segs_down": 14,
+  "order": 5,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 8,
+  "bytes_up": 10589,
+  "bytes_down": 10776,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 6,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h768",
+  "rep": 8,
+  "bytes_up": 2568,
+  "bytes_down": 2612,
+  "segs_up": 6,
+  "segs_down": 5,
+  "order": 7,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h",
+  "rep": 8,
+  "bytes_up": 3017,
+  "bytes_down": 2880,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 8,
+  "retried": false
+ },
+ {
+  "config": "n_x509_h",
+  "rep": 9,
+  "bytes_up": 15538,
+  "bytes_down": 15737,
+  "segs_up": 14,
+  "segs_down": 13,
+  "order": 0,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 9,
+  "bytes_up": 4360,
+  "bytes_down": 3752,
+  "segs_up": 7,
+  "segs_down": 5,
+  "order": 1,
+  "retried": false
+ },
+ {
+  "config": "n_rpk_h",
+  "rep": 9,
+  "bytes_up": 10686,
+  "bytes_down": 10873,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 2,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 9,
+  "bytes_up": 4392,
+  "bytes_down": 3784,
+  "segs_up": 7,
+  "segs_down": 5,
+  "order": 3,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h768",
+  "rep": 9,
+  "bytes_up": 2568,
+  "bytes_down": 2612,
+  "segs_up": 6,
+  "segs_down": 5,
+  "order": 4,
+  "retried": false
+ },
+ {
+  "config": "n_psk_h",
+  "rep": 9,
+  "bytes_up": 3017,
+  "bytes_down": 2880,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 5,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 9,
+  "bytes_up": 2920,
+  "bytes_down": 2783,
+  "segs_up": 6,
+  "segs_down": 4,
+  "order": 6,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 9,
+  "bytes_up": 10589,
+  "bytes_down": 10776,
+  "segs_up": 11,
+  "segs_down": 10,
+  "order": 7,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 9,
+  "bytes_up": 128,
+  "bytes_down": 112,
+  "segs_up": 3,
+  "segs_down": 4,
+  "order": 8,
+  "retried": false
+ }
+]

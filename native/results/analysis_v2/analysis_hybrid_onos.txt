@@ -1,0 +1,228 @@
+============================== HYBRID (Ryu) {"minutes": {"wire": 7.5, "rtt_loss": 63.3, "storm": 19.4, "storm_emu": 24.6}, "proxy_sha256": "0cf23f0e9494df4925c80f37d27bbaf3b21f5fd1d3e86af8efa7418df0f0f3f4", "pilot": false, "reps": 10, "sizes": [20, 45, 80, 125], "configs": ["plain", "n_kem", "n_hyb", "n_psk", "n_psk_h", "n_psk_h768", "n_rpk", "n_rpk_h", "n_x509_h"], "failed": []}
+
+-- bytes both ways: values over repetitions
+   plain       {240: 10}
+   n_kem       {8112: 6, 8388: 4}
+   n_hyb       {8176: 9, 8452: 1}
+   n_psk       {5703: 10}
+   n_psk_h     {5897: 9, 6174: 1}
+   n_psk_h768  {4903: 8, 5180: 2}
+   n_rpk       {21365: 10}
+   n_rpk_h     {21836: 2, 21559: 8}
+   n_x509_h    {31552: 5, 31275: 5}
+
+-- storm controller side CPU (ms): mean ± 95% CI [median]
+   plain      20: 27.0±3.5 [30.0]  45: 50.0±3.4 [50.0]  80: 86.0±6.9 [80.0]  125: 203.0±13.5 [205.0]
+   n_kem      20: 55.0±5.1 [60.0]  45: 123.0±7.6 [130.0]  80: 221.0±6.3 [220.0]  125: 382.0±8.1 [380.0]
+   n_hyb      20: 59.0±7.1 [60.0]  45: 134.0±6.0 [130.0]  80: 237.0±7.6 [240.0]  125: 414.0±7.7 [420.0]
+   n_psk      20: 64.0±6.0 [60.0]  45: 144.0±5.0 [145.0]  80: 245.0±8.4 [245.0]  125: 414.0±10.2 [415.0]
+   n_psk_h    20: 154.0±6.9 [155.0]  45: 345.0±7.7 [345.0]  80: 578.0±17.8 [580.0]  125: 902.0±31.2 [895.0]
+   n_psk_h768 20: 69.0±5.3 [70.0]  45: 151.0±5.3 [150.0]  80: 257.0±7.6 [260.0]  125: 448.0±12.5 [450.0]
+   n_rpk      20: 157.0±8.3 [160.0]  45: 370.0±15.5 [375.0]  80: 593.0±15.5 [595.0]  125: 957.0±21.9 [965.0]
+   n_rpk_h    20: 258.0±7.4 [260.0]  45: 588.0±17.1 [590.0]  80: 954.0±30.4 [945.0]  125: 1505.0±58.6 [1525.0]
+   n_x509_h   20: 265.0±13.6 [260.0]  45: 624.0±15.5 [620.0]  80: 1024.0±28.9 [1010.0]  125: 1572.0±31.2 [1565.0]
+
+-- 1. controller side CPU, Welch (Holm family of 16)
+     20 n_hyb  vs n_kem           0.059 vs     0.055    +7.3%  p=0.32 pHolm=0.32  n.s.
+     20 n_hyb  vs n_psk_h         0.059 vs     0.154   -61.7%  p=2.4e-14 pHolm=3.2e-13
+     20 n_hyb  vs n_psk_h768      0.059 vs     0.069   -14.5%  p=0.021 pHolm=0.059  n.s.
+     20 n_hyb  vs n_rpk_h         0.059 vs     0.258   -77.1%  p=9.8e-20 pHolm=1.6e-18
+     45 n_hyb  vs n_kem           0.134 vs     0.123    +8.9%  p=0.02 pHolm=0.059  n.s.
+     45 n_hyb  vs n_psk_h         0.134 vs     0.345   -61.2%  p=1.1e-19 pHolm=1.6e-18
+     45 n_hyb  vs n_psk_h768      0.134 vs     0.151   -11.3%  p=0.00015 pHolm=0.00091
+     45 n_hyb  vs n_rpk_h         0.134 vs     0.588   -77.2%  p=4.1e-15 pHolm=5.7e-14
+     80 n_hyb  vs n_kem           0.237 vs     0.221    +7.2%  p=0.0018 pHolm=0.0072
+     80 n_hyb  vs n_psk_h         0.237 vs     0.578   -59.0%  p=2.8e-14 pHolm=3.4e-13
+     80 n_hyb  vs n_psk_h768      0.237 vs     0.257    -7.8%  p=0.00051 pHolm=0.0026
+     80 n_hyb  vs n_rpk_h         0.237 vs     0.954   -75.2%  p=1.3e-13 pHolm=1.5e-12
+    125 n_hyb  vs n_kem           0.414 vs     0.382    +8.4%  p=4.4e-06 pHolm=3.5e-05
+    125 n_hyb  vs n_psk_h         0.414 vs     0.902   -54.1%  p=8.8e-12 pHolm=7.9e-11
+    125 n_hyb  vs n_psk_h768      0.414 vs     0.448    -7.6%  p=0.0001 pHolm=0.00072
+    125 n_hyb  vs n_rpk_h         0.414 vs     1.505   -72.5%  p=6.6e-12 pHolm=6.6e-11
+
+-- storm switch-side proxy CPU (ms): mean ± 95% CI [median]
+   plain      20: 0.0±0.0 [0.0]  45: 0.0±0.0 [0.0]  80: 0.0±0.0 [0.0]  125: 0.0±0.0 [0.0]
+   n_kem      20: 43.0±3.5 [40.0]  45: 92.0±4.5 [90.0]  80: 161.0±6.3 [160.0]  125: 245.0±11.3 [245.0]
+   n_hyb      20: 45.0±3.8 [45.0]  45: 101.0±6.3 [100.0]  80: 177.0±6.8 [180.0]  125: 277.0±9.0 [270.0]
+   n_psk      20: 46.0±3.7 [50.0]  45: 112.0±5.6 [110.0]  80: 192.0±5.6 [190.0]  125: 285.0±11.8 [280.0]
+   n_psk_h    20: 132.0±5.6 [130.0]  45: 311.0±6.3 [310.0]  80: 515.0±10.8 [510.0]  125: 749.0±22.2 [740.0]
+   n_psk_h768 20: 46.0±6.0 [50.0]  45: 112.0±5.6 [110.0]  80: 194.0±3.7 [190.0]  125: 297.0±9.0 [290.0]
+   n_rpk      20: 146.0±10.2 [140.0]  45: 332.0±12.5 [330.0]  80: 543.0±16.2 [550.0]  125: 842.0±17.1 [840.0]
+   n_rpk_h    20: 228.0±10.0 [225.0]  45: 526.0±20.6 [525.0]  80: 892.0±30.7 [880.0]  125: 1303.0±57.5 [1290.0]
+   n_x509_h   20: 257.0±10.7 [255.0]  45: 565.0±24.1 [550.0]  80: 933.0±17.9 [935.0]  125: 1368.0±37.5 [1360.0]
+
+-- 1. switch-side proxy CPU, Welch (Holm family of 16)
+     20 n_hyb  vs n_kem           0.045 vs     0.043    +4.7%  p=0.39 pHolm=0.78  n.s.
+     20 n_hyb  vs n_psk_h         0.045 vs     0.132   -65.9%  p=4.6e-15 pHolm=6.5e-14
+     20 n_hyb  vs n_psk_h768      0.045 vs     0.046    -2.2%  p=0.75 pHolm=0.78  n.s.
+     20 n_hyb  vs n_rpk_h         0.045 vs     0.228   -80.3%  p=1.5e-13 pHolm=1.8e-12
+     45 n_hyb  vs n_kem           0.101 vs     0.092    +9.8%  p=0.018 pHolm=0.053  n.s.
+     45 n_hyb  vs n_psk_h         0.101 vs     0.311   -67.5%  p=2.6e-21 pHolm=4.1e-20
+     45 n_hyb  vs n_psk_h768      0.101 vs     0.112    -9.8%  p=0.0086 pHolm=0.034
+     45 n_hyb  vs n_rpk_h         0.101 vs     0.526   -80.8%  p=1.8e-13 pHolm=2e-12
+     80 n_hyb  vs n_kem           0.177 vs     0.161    +9.9%  p=0.001 pHolm=0.0061
+     80 n_hyb  vs n_psk_h         0.177 vs     0.515   -65.6%  p=2e-19 pHolm=3e-18
+     80 n_hyb  vs n_psk_h768      0.177 vs     0.194    -8.8%  p=0.00021 pHolm=0.0015
+     80 n_hyb  vs n_rpk_h         0.177 vs     0.892   -80.2%  p=2.5e-13 pHolm=2.5e-12
+    125 n_hyb  vs n_kem           0.277 vs     0.245   +13.1%  p=0.0001 pHolm=0.00083
+    125 n_hyb  vs n_psk_h         0.277 vs     0.749   -63.0%  p=1.5e-14 pHolm=1.9e-13
+    125 n_hyb  vs n_psk_h768      0.277 vs     0.297    -6.7%  p=0.0022 pHolm=0.011
+    125 n_hyb  vs n_rpk_h         0.277 vs     1.303   -78.7%  p=7.7e-12 pHolm=7e-11
+
+never completed: 0
+
+-- storm_emu time until all are back (ms): mean ± 95% CI [median]
+   plain      20: 19.4±1.0 [19.5]  45: 36.8±1.7 [36.7]  80: 60.8±1.5 [60.7]  125: 91.6±2.2 [91.7]
+   n_kem      20: 24.8±0.8 [24.4]  45: 44.8±1.6 [44.5]  80: 71.8±2.4 [72.3]  125: 306.4±187.9 [114.5]
+   n_hyb      20: 25.4±0.6 [25.5]  45: 46.3±1.5 [45.7]  80: 72.6±2.4 [72.2]  125: 398.7±213.1 [112.4]
+   n_psk      20: 25.7±1.2 [25.0]  45: 43.7±1.3 [44.1]  80: 71.0±1.9 [71.9]  125: 455.4±226.0 [113.7]
+   n_psk_h    20: 35.1±1.2 [35.2]  45: 56.7±1.9 [56.3]  80: 89.1±2.1 [88.0]  125: 130.8±3.0 [131.5]
+   n_psk_h768 20: 25.6±0.7 [25.6]  45: 46.1±1.5 [46.7]  80: 73.0±1.7 [72.4]  125: 358.9±207.9 [115.0]
+   n_rpk      20: 36.2±0.9 [36.0]  45: 58.6±1.4 [58.5]  80: 89.2±2.6 [89.7]  125: 133.7±3.9 [132.8]
+   n_rpk_h    20: 45.6±1.5 [44.9]  45: 75.2±1.3 [75.3]  80: 113.9±2.4 [113.0]  125: 172.5±4.0 [175.2]
+   n_x509_h   20: 47.5±1.1 [47.3]  45: 79.5±2.0 [79.5]  80: 119.2±2.5 [118.0]  125: 179.1±3.2 [179.8]
+
+-- 2. time until all are back, Mann-Whitney, medians shown (Holm family of 16)
+     20 n_hyb  vs n_kem           25.52 vs     24.41    +4.5%  p=0.13 pHolm=0.91  n.s.
+     20 n_hyb  vs n_psk_h         25.52 vs     35.15   -27.4%  p=6.8e-08 pHolm=1.1e-06
+     20 n_hyb  vs n_psk_h768      25.52 vs     25.63    -0.5%  p=0.78 pHolm=1  n.s.
+     20 n_hyb  vs n_rpk_h         25.52 vs     44.93   -43.2%  p=6.8e-08 pHolm=1.1e-06
+     45 n_hyb  vs n_kem           45.74 vs     44.53    +2.7%  p=0.11 pHolm=0.91  n.s.
+     45 n_hyb  vs n_psk_h         45.74 vs     56.33   -18.8%  p=3e-07 pHolm=3.3e-06
+     45 n_hyb  vs n_psk_h768      45.74 vs     46.69    -2.0%  p=0.88 pHolm=1  n.s.
+     45 n_hyb  vs n_rpk_h         45.74 vs     75.33   -39.3%  p=6.8e-08 pHolm=1.1e-06
+     80 n_hyb  vs n_kem           72.18 vs     72.26    -0.1%  p=0.58 pHolm=1  n.s.
+     80 n_hyb  vs n_psk_h         72.18 vs     87.99   -18.0%  p=6.8e-08 pHolm=1.1e-06
+     80 n_hyb  vs n_psk_h768      72.18 vs     72.39    -0.3%  p=1 pHolm=1  n.s.
+     80 n_hyb  vs n_rpk_h         72.18 vs       113   -36.1%  p=6.8e-08 pHolm=1.1e-06
+    125 n_hyb  vs n_kem           112.4 vs     114.5    -1.8%  p=0.78 pHolm=1  n.s.
+    125 n_hyb  vs n_psk_h         112.4 vs     131.5   -14.5%  p=0.036 pHolm=0.32  n.s.
+    125 n_hyb  vs n_psk_h768      112.4 vs       115    -2.3%  p=0.82 pHolm=1  n.s.
+    125 n_hyb  vs n_rpk_h         112.4 vs     175.2   -35.8%  p=0.032 pHolm=0.32  n.s.
+   runs above 900 ms at 125: {'plain': 0, 'n_kem': 4, 'n_hyb': 6, 'n_psk': 7, 'n_psk_h': 0, 'n_psk_h768': 5, 'n_rpk': 0, 'n_rpk_h': 0, 'n_x509_h': 0}
+
+-- registration, median per repetition (ms), no loss: mean ± 95% CI [median]
+   plain      0: 1.4±0.0 [1.4]  2: 7.5±0.0 [7.5]  10: 31.8±0.1 [31.8]  50: 151.8±0.1 [151.8]  100: 302.0±0.1 [301.9]
+   n_kem      0: 4.5±0.2 [4.5]  2: 12.4±0.1 [12.4]  10: 44.8±0.1 [44.8]  50: 205.1±0.2 [205.1]  100: 405.2±0.2 [405.2]
+   n_hyb      0: 4.9±0.2 [4.9]  2: 12.7±0.1 [12.7]  10: 45.2±0.2 [45.1]  50: 205.7±0.3 [205.6]  100: 405.7±0.3 [405.5]
+   n_psk      0: 4.7±0.2 [4.8]  2: 12.5±0.1 [12.5]  10: 44.9±0.1 [44.9]  50: 205.4±0.3 [205.4]  100: 405.4±0.3 [405.3]
+   n_psk_h    0: 12.2±0.1 [12.2]  2: 20.4±0.1 [20.4]  10: 52.4±0.1 [52.3]  50: 213.0±0.2 [213.1]  100: 412.8±0.2 [412.8]
+   n_psk_h768 0: 4.9±0.1 [5.0]  2: 12.7±0.1 [12.7]  10: 45.2±0.2 [45.2]  50: 205.6±0.2 [205.7]  100: 405.5±0.2 [405.5]
+   n_rpk      0: 12.4±0.6 [12.4]  2: 19.4±0.4 [19.5]  10: 52.5±0.4 [52.6]  50: 213.4±0.7 [213.4]  100: 413.1±0.7 [413.0]
+   n_rpk_h    0: 19.1±0.5 [19.0]  2: 27.9±0.6 [28.1]  10: 60.0±0.6 [60.0]  50: 220.1±0.4 [220.1]  100: 420.3±0.7 [420.2]
+   n_x509_h   0: 20.7±0.5 [20.7]  2: 29.2±0.5 [29.2]  10: 68.1±0.7 [68.0]  50: 269.0±0.4 [269.0]  100: 518.9±0.6 [518.9]
+
+-- 3. registration without loss, Welch (Holm family of 20)
+      0 n_hyb  vs n_kem           4.894 vs     4.461    +9.7%  p=0.00054 pHolm=0.0048
+      0 n_hyb  vs n_psk_h         4.894 vs     12.22   -59.9%  p=1.3e-22 pHolm=2.6e-21
+      0 n_hyb  vs n_psk_h768      4.894 vs     4.942    -1.0%  p=0.62 pHolm=1  n.s.
+      0 n_hyb  vs n_rpk_h         4.894 vs     19.12   -74.4%  p=1.1e-14 pHolm=1.5e-13
+      2 n_hyb  vs n_kem           12.74 vs     12.36    +3.1%  p=2.4e-06 pHolm=2.4e-05
+      2 n_hyb  vs n_psk_h         12.74 vs     20.43   -37.6%  p=2.9e-22 pHolm=5.3e-21
+      2 n_hyb  vs n_psk_h768      12.74 vs     12.72    +0.1%  p=0.75 pHolm=1  n.s.
+      2 n_hyb  vs n_rpk_h         12.74 vs      27.9   -54.3%  p=8.1e-13 pHolm=8.9e-12
+     10 n_hyb  vs n_kem           45.18 vs     44.81    +0.8%  p=0.0014 pHolm=0.01
+     10 n_hyb  vs n_psk_h         45.18 vs     52.35   -13.7%  p=5.3e-23 pHolm=1.1e-21
+     10 n_hyb  vs n_psk_h768      45.18 vs      45.2    -0.0%  p=0.83 pHolm=1  n.s.
+     10 n_hyb  vs n_rpk_h         45.18 vs     59.96   -24.6%  p=1.4e-13 pHolm=1.7e-12
+     50 n_hyb  vs n_kem           205.7 vs     205.1    +0.3%  p=0.001 pHolm=0.0082
+     50 n_hyb  vs n_psk_h         205.7 vs       213    -3.4%  p=2.4e-19 pHolm=3.8e-18
+     50 n_hyb  vs n_psk_h768      205.7 vs     205.6    +0.0%  p=0.63 pHolm=1  n.s.
+     50 n_hyb  vs n_rpk_h         205.7 vs     220.1    -6.5%  p=1.3e-21 pHolm=2.2e-20
+    100 n_hyb  vs n_kem           405.7 vs     405.2    +0.1%  p=0.0093 pHolm=0.056  n.s.
+    100 n_hyb  vs n_psk_h         405.7 vs     412.8    -1.7%  p=3.9e-16 pHolm=5.9e-15
+    100 n_hyb  vs n_psk_h768      405.7 vs     405.5    +0.0%  p=0.34 pHolm=1  n.s.
+    100 n_hyb  vs n_rpk_h         405.7 vs     420.3    -3.5%  p=5.6e-16 pHolm=7.8e-15
+
+-- 3b. TOST n_hyb = n_kem within 5 ms
+      0 difference +0.434 ms pHolm=1.2e-19
+      2 difference +0.378 ms pHolm=8.6e-23
+     10 difference +0.373 ms pHolm=1.1e-19
+     50 difference +0.611 ms pHolm=1.7e-15
+    100 difference +0.515 ms pHolm=5.1e-14
+
+-- with loss (descriptive): mean of p50 / mean of p95
+   plain      10ms,1%: 31.9/323.6  10ms,2%: 32.0/292.0  50ms,1%: 151.8/307.9  50ms,2%: 151.9/501.5
+   n_kem      10ms,1%: 44.7/120.9  10ms,2%: 44.9/207.4  50ms,1%: 205.2/519.8  50ms,2%: 205.3/576.6
+   n_hyb      10ms,1%: 45.4/350.8  10ms,2%: 45.5/437.4  50ms,1%: 205.7/338.5  50ms,2%: 205.9/739.8
+   n_psk      10ms,1%: 44.9/280.1  10ms,2%: 45.2/476.2  50ms,1%: 205.3/464.5  50ms,2%: 205.5/692.6
+   n_psk_h    10ms,1%: 52.6/431.4  10ms,2%: 52.8/485.1  50ms,1%: 213.1/498.9  50ms,2%: 213.2/737.2
+   n_psk_h768 10ms,1%: 45.2/217.2  10ms,2%: 45.3/382.7  50ms,1%: 205.7/464.4  50ms,2%: 205.7/616.7
+   n_rpk      10ms,1%: 53.8/335.2  10ms,2%: 55.9/300.4  50ms,1%: 213.5/320.6  50ms,2%: 224.6/560.5
+   n_rpk_h    10ms,1%: 60.8/322.4  10ms,2%: 64.1/347.0  50ms,1%: 220.8/317.2  50ms,2%: 227.6/513.3
+   n_x509_h   10ms,1%: 69.3/163.4  10ms,2%: 69.7/308.9  50ms,1%: 270.2/529.2  50ms,2%: 272.0/636.5
+
+-- sensitivity: 20 switches without the rows measured during light file copying
+   n_hyb vs n_kem: median 25.5 vs 24.3 p=0.092 (all rows p=0.13)
+   n_hyb vs n_psk_h: median 25.5 vs 35.3 p=3.2e-07 (all rows p=6.8e-08)
+   n_hyb vs n_psk_h768: median 25.5 vs 25.5 p=0.8 (all rows p=0.78)
+   n_hyb vs n_rpk_h: median 25.5 vs 45.1 p=2.2e-07 (all rows p=6.8e-08)
+
+============================== ONOS {"minutes": {"compat": 5.5, "storm": 40.2, "dpid": 37.0}, "proxy_sha256": "0cf23f0e9494df4925c80f37d27bbaf3b21f5fd1d3e86af8efa7418df0f0f3f4", "pilot": false, "onos": "2.7.0", "java_opts": "-Xms2G -Xmx2G -XX:+UseG1GC -Dkaraf.log.console=INFO -Dds.lock.timeout.milliseconds=10000 -Djdk.util.zip.disableZip64ExtraFieldValidation=true", "apps": "openflow-base,hostprovider,fwd", "failed": []}
+
+-- compat
+   plain  registered 10/10 [69, 100]%  no ping lost 10/10 [69, 100]%  first ping round without loss 10/10
+   n_kem  registered 10/10 [69, 100]%  no ping lost 10/10 [69, 100]%  first ping round without loss 10/10
+   n_hyb  registered 10/10 [69, 100]%  no ping lost 10/10 [69, 100]%  first ping round without loss 10/10
+   n_psk  registered 10/10 [69, 100]%  no ping lost 10/10 [69, 100]%  first ping round without loss 10/10
+   n_rpk  registered 10/10 [69, 100]%  no ping lost 10/10 [69, 100]%  first ping round without loss 10/10
+
+-- controller-side proxy CPU (ms): mean ± 95% CI [median]
+   n_kem      45: 113.5±4.9 [110.0]  125: 379.0±8.7 [380.0]
+   n_hyb      45: 125.5±2.8 [125.0]  125: 406.0±10.1 [410.0]
+   n_psk      45: 134.0±2.8 [130.0]  125: 425.5±9.4 [425.0]
+   n_rpk      45: 335.0±6.7 [330.0]  125: 1011.5±25.9 [1020.0]
+
+-- controller-side proxy CPU, paired t (Holm family of 8)
+     45 n_kem  vs n_psk          0.1135 vs     0.134   -15.3%  p=1.7e-07 pHolm=6.7e-07
+     45 n_kem  vs n_rpk          0.1135 vs     0.335   -66.1%  p=6.5e-23 pHolm=3.9e-22
+     45 n_hyb  vs n_psk          0.1255 vs     0.134    -6.3%  p=0.00065 pHolm=0.0013
+     45 n_hyb  vs n_rpk          0.1255 vs     0.335   -62.5%  p=3e-23 pHolm=2.4e-22
+    125 n_kem  vs n_psk           0.379 vs    0.4255   -10.9%  p=4.4e-07 pHolm=1.3e-06
+    125 n_kem  vs n_rpk           0.379 vs     1.012   -62.5%  p=5.3e-23 pHolm=3.7e-22
+    125 n_hyb  vs n_psk           0.406 vs    0.4255    -4.6%  p=0.008 pHolm=0.008
+    125 n_hyb  vs n_rpk           0.406 vs     1.012   -59.9%  p=4.4e-21 pHolm=2.2e-20
+
+-- switch-side proxy CPU (ms): mean ± 95% CI [median]
+   n_kem      45: 126.0±3.8 [130.0]  125: 406.0±7.7 [410.0]
+   n_hyb      45: 130.0±4.6 [130.0]  125: 430.5±8.7 [430.0]
+   n_psk      45: 145.0±2.8 [140.0]  125: 453.0±11.0 [450.0]
+   n_rpk      45: 341.5±8.5 [340.0]  125: 1042.0±27.6 [1035.0]
+
+-- switch-side proxy CPU, paired t (Holm family of 8)
+     45 n_kem  vs n_psk           0.126 vs     0.145   -13.1%  p=3.3e-10 pHolm=1.3e-09
+     45 n_kem  vs n_rpk           0.126 vs    0.3415   -63.1%  p=1.3e-21 pHolm=9.1e-21
+     45 n_hyb  vs n_psk            0.13 vs     0.145   -10.3%  p=2e-05 pHolm=4e-05
+     45 n_hyb  vs n_rpk            0.13 vs    0.3415   -61.9%  p=7.7e-21 pHolm=4.6e-20
+    125 n_kem  vs n_psk           0.406 vs     0.453   -10.4%  p=5.5e-07 pHolm=1.6e-06
+    125 n_kem  vs n_rpk           0.406 vs     1.042   -61.0%  p=3.3e-22 pHolm=2.7e-21
+    125 n_hyb  vs n_psk          0.4305 vs     0.453    -5.0%  p=0.0026 pHolm=0.0026
+    125 n_hyb  vs n_rpk          0.4305 vs     1.042   -58.7%  p=1.1e-20 pHolm=5.4e-20
+
+-- ONOS CPU (ms, descriptive): mean ± 95% CI [median]
+   plain      45: 3448.5±372.0 [3360.0]  125: 9619.0±303.1 [9595.0]
+   n_kem      45: 3601.5±419.6 [3300.0]  125: 10307.0±385.5 [9980.0]
+   n_hyb      45: 3764.0±386.9 [3575.0]  125: 10080.5±448.0 [9885.0]
+   n_psk      45: 3604.0±373.0 [3435.0]  125: 10481.5±576.4 [10115.0]
+   n_rpk      45: 3522.5±308.2 [3405.0]  125: 10152.0±342.7 [10180.0]
+
+-- time until all are back (ms, descriptive): mean ± 95% CI [median]
+   plain      45: 293.9±18.5 [291.9]  125: 2258.2±139.9 [2276.7]
+   n_kem      45: 416.0±135.2 [299.6]  125: 2042.0±164.9 [1938.3]
+   n_hyb      45: 335.1±80.0 [305.6]  125: 2055.5±177.8 [2156.0]
+   n_psk      45: 369.8±109.4 [301.7]  125: 2141.3±493.6 [2083.9]
+   n_rpk      45: 310.5±18.0 [304.3]  125: 2125.4±208.9 [2184.7]
+
+-- dpid takeover, counts of trials with exact 95% intervals
+   native-kem bind=False attacker first=False attacker registered 0/20 [0, 17]%  gets commands 0/20 [0, 17]%  victim registered 20/20 [83, 100]% gets commands 20/20 [83, 100]%  victim cut 0  refused by proxy 0
+   native-kem bind=False attacker first=True  attacker registered 20/20 [83, 100]%  gets commands 20/20 [83, 100]%  victim registered 0/20 [0, 17]% gets commands 0/20 [0, 17]%  victim cut 20  refused by proxy 0
+   native-kem bind=True  attacker first=False attacker registered 0/20 [0, 17]%  gets commands 0/20 [0, 17]%  victim registered 20/20 [83, 100]% gets commands 20/20 [83, 100]%  victim cut 0  refused by proxy 20
+   native-kem bind=True  attacker first=True  attacker registered 0/20 [0, 17]%  gets commands 0/20 [0, 17]%  victim registered 20/20 [83, 100]% gets commands 20/20 [83, 100]%  victim cut 0  refused by proxy 20
+   tls-psk    bind=False attacker first=False attacker registered 0/20 [0, 17]%  gets commands 0/20 [0, 17]%  victim registered 20/20 [83, 100]% gets commands 20/20 [83, 100]%  victim cut 0  refused by proxy 0
+   tls-psk    bind=False attacker first=True  attacker registered 20/20 [83, 100]%  gets commands 20/20 [83, 100]%  victim registered 0/20 [0, 17]% gets commands 0/20 [0, 17]%  victim cut 20  refused by proxy 0
+   tls-psk    bind=True  attacker first=False attacker registered 0/20 [0, 17]%  gets commands 0/20 [0, 17]%  victim registered 20/20 [83, 100]% gets commands 20/20 [83, 100]%  victim cut 0  refused by proxy 20
+   tls-psk    bind=True  attacker first=True  attacker registered 0/20 [0, 17]%  gets commands 0/20 [0, 17]%  victim registered 20/20 [83, 100]% gets commands 20/20 [83, 100]%  victim cut 0  refused by proxy 20
+   tls-rpk    bind=False attacker first=False attacker registered 0/20 [0, 17]%  gets commands 0/20 [0, 17]%  victim registered 20/20 [83, 100]% gets commands 20/20 [83, 100]%  victim cut 0  refused by proxy 0
+   tls-rpk    bind=False attacker first=True  attacker registered 20/20 [83, 100]%  gets commands 20/20 [83, 100]%  victim registered 0/20 [0, 17]% gets commands 0/20 [0, 17]%  victim cut 20  refused by proxy 0
+   tls-rpk    bind=True  attacker first=False attacker registered 0/20 [0, 17]%  gets commands 0/20 [0, 17]%  victim registered 20/20 [83, 100]% gets commands 20/20 [83, 100]%  victim cut 0  refused by proxy 20
+   tls-rpk    bind=True  attacker first=True  attacker registered 0/20 [0, 17]%  gets commands 0/20 [0, 17]%  victim registered 20/20 [83, 100]% gets commands 20/20 [83, 100]%  victim cut 0  refused by proxy 20

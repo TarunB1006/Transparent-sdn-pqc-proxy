@@ -1,0 +1,163 @@
+theory pqsdn_v3_kem_bind
+begin
+
+/* Symbolic model of the signature-free native-kem handshake and one rekeying (../PROTOCOL.md).
+   - The network is the Dolev-Yao adversary. Long-term keys can be revealed.
+   - ML-KEM is modelled as public-key encryption of a fresh secret, so implicit
+     rejection and re-encapsulation attacks are outside the model.
+   - AEAD records are modelled as symmetric encryption. Sequence numbers,
+     truncation and the record length are outside the model.
+   - Any agent may act in both roles with the same long-term key.
+   This file adds the datapath ID binding (--bind, ../PROTOCOL.md) to the pinned model.
+   -D=NOBIND removes the controller-side check, as without --bind. */
+
+builtins: asymmetric-encryption, symmetric-encryption, hashing
+functions: kdf/2
+
+/* Proof search order only, no effect on the statements: look at the controller's
+   confirmation value and at the secrets inside it before anything else. */
+tactic: confirmation
+presort: s
+prio:
+    regex "KU\( ~s1"
+prio:
+    regex "KU\( kdf\("
+
+rule Register:
+    [ Fr(~k) ] --> [ !Ltk($A, ~k), !Trusted($A, pk(~k)), Out(pk(~k)) ]
+rule Reveal_ltk:
+    [ !Ltk(A, k) ] --[ Reveal(A) ]-> [ Out(k) ]
+
+/* ss1 authenticates the controller, ss3 the switch, ephemeral ss2 gives
+   forward secrecy. No signatures. */
+rule S1:
+    let head = <'m1', ~n, pk(~e), h(pkC), aenc(~s1, pkC)>
+        m1   = <head, senc(h(pk(kS)), kdf(h(head), ~s1))>
+    in
+    [ Fr(~n), Fr(~e), Fr(~sid), Fr(~s1), !Ltk(S, kS)
+    , !Trusted(C, pkC)
+    ]
+  --[ StartS(S, C, ~s1) ]->
+    [ Out(m1), S1(S, C, ~sid, ~e, ~s1, kS, m1) ]
+
+rule C1:
+    let head = <'m1', n, epk, h(pk(kC)), aenc(s1, pk(kC))>
+        m1   = <head, senc(h(pkS), kdf(h(head), s1))>
+        body = <~nc, aenc(~s2, epk), aenc(~s3, pkS)>
+        th   = h(<m1, body>)
+        k    = kdf(th, <s1, ~s2, ~s3>)
+    in
+    [ In(m1), Fr(~nc), Fr(~s2), Fr(~s3), Fr(~sid), !Ltk(C, kC), !Trusted(S, pkS) ]
+  --[ RunningC(C, <th, k>) ]->
+    [ Out(<body, kdf(k, 'confirm')>), C1(C, S, ~sid, th, k) ]
+
+rule S2:
+    let body = <nc, aenc(s2, pk(~e)), aenc(s3, pk(kS))>
+        th   = h(<m1, body>)
+        k    = kdf(th, <s1, s2, s3>)
+    in
+    [ S1(S, C, ~sid, ~e, s1, kS, m1), In(<body, kdf(k, 'confirm')>) ]
+  --[ CommitS(S, C, <th, k>), RunningS(S, <th, k>) ]->
+    [ Out(senc('auth', <k, 'c2s'>)), S2(S, C, ~sid, k), !Chain(k) ]
+
+rule C2:
+    [ C1(C, S, ~sid, th, k), In(senc('auth', <k, 'c2s'>)) ]
+  --[ CommitC(C, S, <th, k>) ]->
+    [ C2(C, S, ~sid, k) ]
+
+/* Rekeying: a fresh ML-KEM exchange inside the channel. */
+rule S_rekey1:
+    [ S2(S, C, ~sid, k), Fr(~e2) ]
+    --> [ Out(senc(<'rekey1', pk(~e2)>, <k, 'c2s'>)), S3(S, C, ~sid, k, ~e2) ]
+rule C_rekey2:
+    let ct = aenc(~s2, epk)
+        k2 = kdf(<'rekey', h(<epk, ct>)>, kdf(k, ~s2)) in
+    [ C2(C, S, ~sid, k), In(senc(<'rekey1', epk>, <k, 'c2s'>)), Fr(~s2) ]
+  --[ RekeyC(C, S, k, k2) ]->
+    [ Out(senc(<'rekey2', ct>, <k, 's2c'>)) ]
+rule S_rekey3:
+    let ct = aenc(s2, pk(~e2))
+        k2 = kdf(<'rekey', h(<pk(~e2), ct>)>, kdf(k, s2)) in
+    [ S3(S, C, ~sid, k, ~e2), In(senc(<'rekey2', ct>, <k, 's2c'>)) ]
+  --[ RekeyS(S, C, k, k2) ]-> [ ]
+rule Reveal_chain:
+    [ !Chain(k) ] --[ RevealChain(k) ]-> [ Out(k) ]
+
+lemma executable: exists-trace
+  "Ex S C t k k2 #i #j #l. CommitS(S,C,t)@i & CommitC(C,S,t)@j & RekeyS(S,C,k,k2)@l
+     & not (Ex A #r. Reveal(A)@r) & not (Ex x #r. RevealChain(x)@r)"
+
+/* Helper: only the pinned controller learns the first secret. KU is Tamarin's
+   internal attacker knowledge, which lets later proofs apply this lemma. */
+lemma first_secret [reuse]:
+  "All S C s #i #j. StartS(S,C,s)@i & KU(s)@j ==> (Ex #r. Reveal(C)@r & #r < #j)"
+
+lemma unique_switch [reuse]:
+  "All S C S2 C2 t #i #j. CommitS(S,C,t)@i & CommitS(S2,C2,t)@j ==> #i = #j"
+
+/* Proven in pqsdn_kem.spthy; reused here. */
+lemma agreement_controller [reuse, heuristic={confirmation}]:
+  "All S C t #i. CommitC(C,S,t)@i
+     ==> (Ex #j. RunningS(S,t)@j & #j < #i
+            & not (Ex S2 C2 #i2. CommitC(C2,S2,t)@i2 & not (#i2 = #i)))
+       | (Ex #r. Reveal(S)@r & #r < #i)"
+
+/* ---------------------------------------------------------------- datapath ID binding
+   The operator binds each switch key to one datapath ID, one-to-one. An honest switch
+   announces its own ID in FEATURES_REPLY over the established channel. */
+rule Bind:
+    [ !Trusted(A, pkA) ] --[ Bound(A, $D) ]-> [ !Bind(A, $D) ]
+restriction one_id_per_switch:
+  "All A d1 d2 #i #j. Bound(A,d1)@i & Bound(A,d2)@j ==> #i = #j"
+restriction one_switch_per_id:
+  "All A1 A2 d #i #j. Bound(A1,d)@i & Bound(A2,d)@j ==> #i = #j"
+
+rule S_features:
+    [ S2(S, C, ~sid, k), !Bind(S, d) ]
+  --[ SendFeatures(S, d) ]->
+    [ Out(senc(<'features', d>, <k, 'c2s'>)) ]
+
+/* A compromised switch behind its own, honest switch-side proxy: the proxy forwards whatever
+   FEATURES_REPLY its switch sends, so the switch announces any datapath ID it likes inside a
+   correctly authenticated channel. This is the attacker of CVE-2018-1000155. */
+rule S_features_compromised:
+    [ S2(S, C, ~sid, k), In(d) ]
+  --[ CompromisedSwitch(S) ]->
+    [ Out(senc(<'features', d>, <k, 'c2s'>)) ]
+
+#ifdef NOBIND
+rule C_features:
+    [ C2(C, S, ~sid, k), In(senc(<'features', d>, <k, 'c2s'>)) ]
+  --[ AcceptDpid(C, S, d, k) ]-> [ ]
+#else
+rule C_features:
+    [ C2(C, S, ~sid, k), In(senc(<'features', d>, <k, 'c2s'>)), !Bind(S, d) ]
+  --[ AcceptDpid(C, S, d, k) ]-> [ ]
+#endif
+
+lemma executable_bind: exists-trace
+  "Ex C S d k #i. AcceptDpid(C,S,d,k)@i & not (Ex A #r. Reveal(A)@r)"
+
+/* A datapath ID that the controller accepts was announced by the switch it is bound to,
+   (dpid_owner: the session is authenticated as the owner, whoever else is compromised;
+   dpid_owner_present: the owner itself sent it, unless its key or the session key leaked). Leaks of other,
+   authorized switches do not matter: a compromised switch cannot take over another switch's
+   ID (CVE-2018-1000155). Expected: verified with the binding, falsified with -D=NOBIND. */
+lemma dpid_owner:
+  "All C S O d k #i #j. AcceptDpid(C,S,d,k)@i & Bound(O,d)@j ==> S = O"
+
+/* The owner of the accepted datapath ID really took part: combine dpid_owner with this. */
+lemma dpid_owner_present:
+  "All C S d k #i #j. AcceptDpid(C,S,d,k)@i & Bound(S,d)@j
+     ==> (Ex #l. SendFeatures(S,d)@l & #l < #i) | (Ex #c. CompromisedSwitch(S)@c & #c < #i)
+       | (Ex #r. Reveal(S)@r & #r < #i) | (Ex #r. RevealChain(k)@r)"
+
+/* Negative control, run with -D=NOBIND: a compromised authorized switch S announces the
+   datapath ID of another switch O, and the controller accepts it although O's key and the
+   session key stay secret. Expected: verified (trace found) with -D=NOBIND, falsified with
+   the binding. */
+lemma takeover: exists-trace
+  "Ex C S O d k #i #j #r. AcceptDpid(C,S,d,k)@i & Bound(O,d)@j & CompromisedSwitch(S)@r & not (S = O)
+     & not (Ex A #x. Reveal(A)@x) & not (Ex #x. RevealChain(k)@x)"
+
+end

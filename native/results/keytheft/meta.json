@@ -1,0 +1,7 @@
+{
+ "sha256": {
+  "pqcproxy": "4b95bfcb199361df2b551f6bedc6d4ade8a16bbee142d8a4604a20d0d001308c",
+  "pqcproxy-test": "3e779648c6613942d474c7eb0afd6607d1b17c6670f83e3ba30326efeeb4acfd"
+ },
+ "trials": 20
+}

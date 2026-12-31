@@ -1,0 +1,22 @@
+{
+ "proxy_sha256": "5365ddcd794b7f5ed1d0920e161ca1f5fd7ec8fc43f0393a47372026ee0d3799",
+ "pilot": false,
+ "reps": 20,
+ "sizes": [
+  45,
+  80,
+  125
+ ],
+ "window": 32,
+ "configs": [
+  "plain",
+  "n_rpk",
+  "n_kem",
+  "n_kem_gate",
+  "n_psk",
+  "n_psk_gate",
+  "n_classical",
+  "n_classical_gate"
+ ],
+ "minutes": 17.3
+}

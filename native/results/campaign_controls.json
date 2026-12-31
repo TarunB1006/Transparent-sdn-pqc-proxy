@@ -1,0 +1,18 @@
+{
+ "trials": 100,
+ "results": {
+  "native: control: rogue switch, authentication off": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  },
+  "native: control: rogue controller, authentication off": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  }
+ },
+ "notes": []
+}

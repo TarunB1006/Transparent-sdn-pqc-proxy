@@ -1,0 +1,79 @@
+burst experiment, 480 rows
+
+per cell: reps, stalled reps (>900 ms), reps with ListenOverflows, median all-ready ms, median of per-rep p50 registration ms, mean ctrl CPU ms
+  n= 45 plain             20  stalled  0  overflow  0  all_ready    36.0  p50   30.6  cpu     44
+  n= 45 n_rpk             20  stalled  0  overflow  0  all_ready    58.8  p50   52.3  cpu    381
+  n= 45 n_kem             20  stalled  0  overflow  0  all_ready    45.0  p50   30.4  cpu    126
+  n= 45 n_kem_gate        20  stalled  0  overflow  0  all_ready    45.8  p50   31.4  cpu    126
+  n= 45 n_psk             20  stalled  0  overflow  0  all_ready    45.0  p50   31.4  cpu    144
+  n= 45 n_psk_gate        20  stalled  0  overflow  0  all_ready    44.9  p50   31.7  cpu    145
+  n= 45 n_classical       20  stalled  0  overflow  0  all_ready    46.8  p50   32.5  cpu    178
+  n= 45 n_classical_gate  20  stalled  0  overflow  0  all_ready    46.3  p50   31.2  cpu    175
+  n= 80 plain             20  stalled  0  overflow  0  all_ready    59.2  p50   50.9  cpu     81
+  n= 80 n_rpk             20  stalled  0  overflow  0  all_ready    88.0  p50   68.5  cpu    671
+  n= 80 n_kem             20  stalled  0  overflow  0  all_ready    70.6  p50   54.8  cpu    231
+  n= 80 n_kem_gate        20  stalled  0  overflow  0  all_ready    72.1  p50   53.6  cpu    233
+  n= 80 n_psk             20  stalled  0  overflow  0  all_ready    70.7  p50   54.5  cpu    260
+  n= 80 n_psk_gate        20  stalled  0  overflow  0  all_ready    72.5  p50   54.5  cpu    261
+  n= 80 n_classical       20  stalled  0  overflow  0  all_ready    75.4  p50   55.9  cpu    333
+  n= 80 n_classical_gate  20  stalled  0  overflow  0  all_ready    74.7  p50   58.6  cpu    322
+  n=125 plain             20  stalled  2  overflow  3  all_ready    93.4  p50   80.4  cpu    127
+  n=125 n_rpk             20  stalled  0  overflow  0  all_ready   125.9  p50  100.1  cpu    996
+  n=125 n_kem             20  stalled  2  overflow  2  all_ready   105.0  p50   91.5  cpu    352
+  n=125 n_kem_gate        20  stalled  0  overflow  0  all_ready   109.6  p50   85.1  cpu    360
+  n=125 n_psk             20  stalled  3  overflow  3  all_ready   108.9  p50   93.8  cpu    388
+  n=125 n_psk_gate        20  stalled  0  overflow  0  all_ready   111.7  p50   82.3  cpu    396
+  n=125 n_classical       20  stalled  1  overflow  1  all_ready   106.6  p50   92.5  cpu    474
+  n=125 n_classical_gate  20  stalled  0  overflow  0  all_ready   115.9  p50   87.9  cpu    490
+
+1. stalled repetitions, Fisher exact (X vs X_gate)
+  n= 45 n_kem        0/20 vs 0/20                                         p=1  Holm=1
+  n= 45 n_psk        0/20 vs 0/20                                         p=1  Holm=1
+  n= 45 n_classical  0/20 vs 0/20                                         p=1  Holm=1
+  n= 80 n_kem        0/20 vs 0/20                                         p=1  Holm=1
+  n= 80 n_psk        0/20 vs 0/20                                         p=1  Holm=1
+  n= 80 n_classical  0/20 vs 0/20                                         p=1  Holm=1
+  n=125 n_kem        2/20 vs 0/20                                         p=0.49  Holm=1
+  n=125 n_psk        3/20 vs 0/20                                         p=0.23  Holm=1
+  n=125 n_classical  1/20 vs 0/20                                         p=1  Holm=1
+
+2. time until all switches are back, Mann-Whitney
+  n= 45 n_kem        median 45.0 vs 45.8 ms, U=177                        p=0.54  Holm=1
+  n= 45 n_psk        median 45.0 vs 44.9 ms, U=214                        p=0.71  Holm=1
+  n= 45 n_classical  median 46.8 vs 46.3 ms, U=208                        p=0.84  Holm=1
+  n= 80 n_kem        median 70.6 vs 72.1 ms, U=170                        p=0.42  Holm=1
+  n= 80 n_psk        median 70.7 vs 72.5 ms, U=136                        p=0.086  Holm=0.69
+  n= 80 n_classical  median 75.4 vs 74.7 ms, U=226                        p=0.49  Holm=1
+  n=125 n_kem        median 105.0 vs 109.6 ms, U=167                      p=0.38  Holm=1
+  n=125 n_psk        median 108.9 vs 111.7 ms, U=192                      p=0.84  Holm=1
+  n=125 n_classical  median 106.6 vs 115.9 ms, U=91                       p=0.0033  Holm=0.03
+
+3. median registration time, equivalence within 5 ms (TOST; small p = equivalent)
+  n= 45 n_kem        gate - none = +0.58 ms (margin 5 ms)                 p=2.4e-07  Holm=2.2e-06
+  n= 45 n_psk        gate - none = +1.24 ms (margin 5 ms)                 p=0.00014  Holm=0.00095
+  n= 45 n_classical  gate - none = -0.40 ms (margin 5 ms)                 p=1.9e-05  Holm=0.00015
+  n= 80 n_kem        gate - none = -1.01 ms (margin 5 ms)                 p=0.045  Holm=0.19
+  n= 80 n_psk        gate - none = -1.47 ms (margin 5 ms)                 p=0.036  Holm=0.19
+  n= 80 n_classical  gate - none = -0.69 ms (margin 5 ms)                 p=0.032  Holm=0.19
+  n=125 n_kem        gate - none = -8.52 ms (margin 5 ms)                 p=0.93  Holm=1
+  n=125 n_psk        gate - none = -10.21 ms (margin 5 ms)                p=0.98  Holm=1
+  n=125 n_classical  gate - none = -4.94 ms (margin 5 ms)                 p=0.49  Holm=1
+
+4. controller CPU (10 ms resolution), Welch
+  n= 45 n_kem        126 vs 126 ms (-0.4%)                                p=0.87  Holm=1
+  n= 45 n_psk        144 vs 145 ms (+1.0%)                                p=0.64  Holm=1
+  n= 45 n_classical  178 vs 175 ms (-1.4%)                                p=0.53  Holm=1
+  n= 80 n_kem        231 vs 233 ms (+0.6%)                                p=0.66  Holm=1
+  n= 80 n_psk        260 vs 261 ms (+0.2%)                                p=0.9  Holm=1
+  n= 80 n_classical  333 vs 322 ms (-3.4%)                                p=0.45  Holm=1
+  n=125 n_kem        352 vs 360 ms (+2.3%)                                p=0.2  Holm=1
+  n=125 n_psk        388 vs 396 ms (+2.1%)                                p=0.14  Holm=1
+  n=125 n_classical  474 vs 490 ms (+3.4%)                                p=0.00023  Holm=0.0021
+
+for the record (planned Mann-Whitney of the main plan, not a new test): n_kem_gate against n_rpk and n_psk
+  n= 45 n_kem_gate vs n_rpk  median   45.8 vs   58.8 ms  p=6.8e-08
+  n= 45 n_kem_gate vs n_psk  median   45.8 vs   45.0 ms  p=0.46
+  n= 80 n_kem_gate vs n_rpk  median   72.1 vs   88.0 ms  p=9.2e-08
+  n= 80 n_kem_gate vs n_psk  median   72.1 vs   70.7 ms  p=0.22
+  n=125 n_kem_gate vs n_rpk  median  109.6 vs  125.9 ms  p=3.7e-05
+  n=125 n_kem_gate vs n_psk  median  109.6 vs  108.9 ms  p=0.88

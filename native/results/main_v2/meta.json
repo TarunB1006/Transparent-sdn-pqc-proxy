@@ -1,0 +1,18 @@
+{
+ "pilot": false,
+ "reps": 10,
+ "minutes": {
+  "wire": 8.3,
+  "rtt_loss": 73.5,
+  "storm": 21.5,
+  "storm_emu": 29.1,
+  "arrival_emu": 21.4,
+  "flood": 43.4,
+  "traffic_analysis": 5.4
+ },
+ "proxy_sha256": "5f158ca240a3e895912c1d95a018eeae5f686d145d9a357de21b1e2b4d634cf6",
+ "cpu_flags": [
+  "aes"
+ ],
+ "failed": []
+}

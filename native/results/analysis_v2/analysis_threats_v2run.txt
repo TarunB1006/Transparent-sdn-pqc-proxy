@@ -1,0 +1,154 @@
+== attacks: successes / trials, refusals logged, recovery ms median (min to max)
+plain  inject rule        20/20  refused   0  channel not cut
+plain  modify rule        20/20  refused   0  channel not cut
+plain  replay rule        20/20  refused   0  channel not cut
+plain  rogue controller   20/20  refused   0  2974 (2490 to 2994)
+plain  rogue switch       20/20  refused   0  channel not cut
+n_rpk  inject rule         0/20  refused  20  1529 (1526 to 1533)
+n_rpk  modify rule         0/20  refused  20  1340 (1041 to 1346)
+n_rpk  replay rule         0/20  refused  20  1103 (1048 to 1557)
+n_rpk  rogue controller    0/20  refused  20  1396 (919 to 1400)
+n_rpk  rogue switch        0/20  refused  20  channel not cut
+n_psk  inject rule         0/20  refused  20  1529 (1205 to 1531)
+n_psk  modify rule         0/20  refused  20  1338 (1230 to 1343)
+n_psk  replay rule         0/20  refused  20  1051 (1049 to 1552)
+n_psk  rogue controller    0/20  refused  20  1398 (1195 to 1400)
+n_psk  rogue switch        0/20  refused  20  channel not cut
+n_sig  inject rule         0/20  refused  20  1529 (1495 to 1532)
+n_sig  modify rule         0/20  refused  20  1340 (1335 to 1345)
+n_sig  replay rule         0/20  refused  20  1053 (1048 to 1553)
+n_sig  rogue controller    0/20  refused  20  1397 (1144 to 1400)
+n_sig  rogue switch        0/20  refused  20  channel not cut
+n_kem  inject rule         0/20  refused  20  1529 (1111 to 1530)
+n_kem  modify rule         0/20  refused  20  1338 (1232 to 1344)
+n_kem  replay rule         0/20  refused  20  1051 (1047 to 1552)
+n_kem  rogue controller    0/20  refused  20  1397 (1079 to 1400)
+n_kem  rogue switch        0/20  refused  20  channel not cut
+
+DSCP data from native/results/dscp_v2/dscp.json
+
+== dscp: median setup latency ms, mean of repetitions
+                                   plain           n_kem      n_kem_prio       n_kem_cap       n_rpk_cap
+load_1000    urgent              4.3±0.2         4.1±0.1         4.1±0.1         4.2±0.2         4.2±0.1
+load_1000    normal              3.8±0.1         3.8±0.0         3.7±0.0         3.8±0.0         3.8±0.0
+load_1500    urgent            35.9±31.6       17.7±15.1         6.9±1.3         6.9±0.9         5.9±1.1
+load_1500    normal            36.0±31.9       17.7±15.2       26.3±26.8       14.4±14.7       13.3±15.8
+load_2000    urgent          536.6±194.5     298.9±179.0         8.5±0.3         8.6±0.2         8.4±0.3
+load_2000    normal          536.4±194.5     298.5±178.8     477.8±211.9     373.7±117.9     370.1±227.3
+load_2500    urgent          954.4±220.6    1031.6±331.4         8.7±0.5         8.8±0.4         8.8±0.5
+load_2500    normal          955.1±221.1    1032.5±331.7    1408.3±377.9    1177.0±314.6    1138.5±309.9
+burst        urgent           266.3±10.5       251.0±7.0        10.1±0.2        12.0±0.4        12.0±0.3
+burst        normal           264.2±10.9       248.7±7.6       274.6±9.1      251.1±10.7       245.4±9.7
+types        voice           321.4±116.3      303.1±66.5         8.7±0.5         8.6±0.5         8.8±0.4
+types        video           312.1±114.0      297.8±65.9         8.9±0.5        10.7±0.7        10.7±0.4
+types        bulk            315.8±116.3      296.7±65.6     620.7±325.7     553.9±299.7     637.9±271.0
+fake_urgent  urgent          986.0±235.2    1043.2±362.2     561.1±220.1         8.7±0.5         8.6±0.4
+fake_urgent  normal          985.8±235.0    1042.9±362.4    3391.9±440.6    1288.4±350.6    1155.2±244.3
+fake_urgent  attacker        986.8±236.7    1045.0±364.1     561.9±220.9    1194.2±292.2    1109.5±227.1
+
+== dscp: 99th percentile ms, mean of repetitions
+                                   plain           n_kem      n_kem_prio       n_kem_cap       n_rpk_cap
+load_1000    urgent              6.6±0.4         6.6±0.6         6.6±0.3         6.3±0.4         6.7±0.5
+load_1000    normal              6.5±0.4         6.4±0.6         6.4±0.6         6.1±0.4         6.4±0.6
+load_1500    urgent            95.7±57.8      102.8±43.7        11.3±0.8        11.7±0.4        10.8±0.7
+load_1500    normal            95.7±57.9      102.5±43.7       94.7±58.0       96.0±45.7       48.7±32.6
+load_2000    urgent          838.2±265.0     639.7±233.5        11.5±0.4        11.8±0.5        11.8±0.3
+load_2000    normal          838.3±264.9     639.9±233.4     746.9±202.3     755.5±196.4     666.9±231.1
+load_2500    urgent         1384.2±370.4    1544.9±553.4        12.1±0.5    1786.3±621.8    1699.6±518.5
+load_2500    normal         1384.7±370.4    1545.0±553.5    2084.8±509.8    1819.9±640.0    1716.5±525.5
+burst        urgent           504.6±14.0      500.9±32.8        14.9±1.8      472.4±23.5      486.9±32.0
+burst        normal           509.5±13.5      499.3±30.0      499.7±17.9      484.5±25.9      500.7±31.5
+types        voice            545.8±91.7      580.8±44.6        13.6±1.3        18.9±6.8        15.9±6.6
+types        video            546.3±91.7      580.4±44.8        19.1±6.8     980.0±323.5    1014.4±284.1
+types        bulk             546.6±91.5      580.3±44.4    1009.5±356.4     986.0±323.5    1018.7±285.1
+fake_urgent  urgent         1393.0±526.7    1490.0±499.0     906.8±229.3        12.3±0.9        12.4±0.4
+fake_urgent  normal         1393.4±527.0    1490.8±499.3    5176.4±749.5    1749.4±521.0    1709.9±306.5
+fake_urgent  attacker       1393.3±527.1    1491.5±499.6     906.8±229.3    1749.3±521.0    1710.8±306.5
+
+== dscp: delivered %, mean of repetitions
+                                   plain           n_kem      n_kem_prio       n_kem_cap       n_rpk_cap
+load_1000    urgent            100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0
+load_1000    normal            100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0
+load_1500    urgent            100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0
+load_1500    normal            100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0
+load_2000    urgent            100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0
+load_2000    normal            100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0
+load_2500    urgent            100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0
+load_2500    normal            100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0
+burst        urgent            100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0
+burst        normal            100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0
+types        voice              92.5±5.1       100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0
+types        video              92.7±4.7       100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0
+types        bulk               92.6±4.9       100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0
+fake_urgent  urgent            100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0
+fake_urgent  normal            100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0
+fake_urgent  attacker          100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0       100.0±0.0
+repetitions 10 max sender delay ms 2.9
+-- urgent: limited priority against none (family of 7)
+   load_1000                                       4.2 against      4.1     +0.8%  pHolm=0.7  n.s.
+   load_1500                                       6.9 against     17.7    -61.1%  pHolm=0.28  n.s.
+   load_2000                                       8.6 against    298.9    -97.1%  pHolm=0.016
+   load_2500                                       8.8 against   1031.6    -99.1%  pHolm=0.00032
+   burst                                          12.0 against    251.0    -95.2%  pHolm=3e-13
+   types                                           8.6 against    303.1    -97.2%  pHolm=2.1e-05
+   fake_urgent                                     8.7 against   1043.2    -99.2%  pHolm=0.00047
+-- urgent: priority without limit against none (family of 7)
+   load_1000                                       4.1 against      4.1     -0.9%  pHolm=0.62  n.s.
+   load_1500                                       6.9 against     17.7    -61.1%  pHolm=0.28  n.s.
+   load_2000                                       8.5 against    298.9    -97.1%  pHolm=0.021
+   load_2500                                       8.7 against   1031.6    -99.2%  pHolm=0.00032
+   burst                                          10.1 against    251.0    -96.0%  pHolm=3.1e-13
+   types                                           8.7 against    303.1    -97.1%  pHolm=2.1e-05
+   fake_urgent                                   561.1 against   1043.2    -46.2%  pHolm=0.064  n.s.
+-- urgent: n_kem_cap against n_rpk_cap (family of 7)
+   load_1000                                       4.2 against      4.2     +0.1%  pHolm=1  n.s.
+   load_1500                                       6.9 against      5.9    +16.8%  pHolm=0.99  n.s.
+   load_2000                                       8.6 against      8.4     +1.9%  pHolm=1  n.s.
+   load_2500                                       8.8 against      8.8     +0.4%  pHolm=1  n.s.
+   burst                                          12.0 against     12.0     +0.4%  pHolm=1  n.s.
+   types                                           8.6 against      8.8     -2.5%  pHolm=1  n.s.
+   fake_urgent                                     8.7 against      8.6     +0.3%  pHolm=1  n.s.
+-- ordinary: limited priority against none (family of 7)
+   load_1000                                       3.8 against      3.8     -0.1%  pHolm=1  n.s.
+   load_1500                                      14.4 against     17.7    -18.7%  pHolm=1  n.s.
+   load_2000                                     373.7 against    298.5    +25.2%  pHolm=1  n.s.
+   load_2500                                    1177.0 against   1032.5    +14.0%  pHolm=1  n.s.
+   burst                                         251.1 against    248.7     +1.0%  pHolm=1  n.s.
+   types                                         553.9 against    296.7    +86.7%  pHolm=0.61  n.s.
+   fake_urgent                                  1288.4 against   1042.9    +23.5%  pHolm=1  n.s.
+
+== connection flood: registration p50 ms, p95 ms, ctrl CPU %, failures/attempts
+n_psk  limit=True    200/s      12.8±0.2      13.4±0.3       7.8±0.3  0/120  opened/s 200
+n_psk  limit=True   1000/s      12.9±0.1      13.4±0.2       9.6±0.3  0/120  opened/s 1000
+n_psk  limit=False     0/s      12.6±0.2      13.3±0.4       1.2±0.2  0/149  opened/s 0
+n_psk  limit=False   200/s      13.1±0.2      13.7±0.2      19.4±0.3  0/120  opened/s 200
+n_psk  limit=False  1000/s      13.3±0.1      14.0±0.2      21.2±0.4  0/120  opened/s 1000
+n_kem  limit=True    200/s      12.5±0.2      13.1±0.3       7.9±1.0  0/120  opened/s 200
+n_kem  limit=True   1000/s      12.8±0.2      13.2±0.2       9.5±0.8  0/120  opened/s 1000
+n_sig  limit=True    200/s      18.8±0.6      21.5±0.9      24.4±0.6  0/120  opened/s 200
+n_sig  limit=True   1000/s      19.1±0.9      24.1±2.7      23.1±0.7  0/118  opened/s 1000
+n_rpk  limit=False     0/s      19.6±0.5      23.6±1.1       2.5±0.2  0/140  opened/s 0
+n_rpk  limit=False   200/s      20.5±0.6      27.0±3.1      77.9±1.2  0/114  opened/s 200
+n_rpk  limit=False  1000/s      21.2±0.5      27.1±1.9      84.2±0.8  0/112  opened/s 1000
+n_kem  limit=False     0/s      12.2±0.1      12.7±0.2       1.0±0.2  0/150  opened/s 0
+n_kem  limit=False   200/s      12.8±0.1      13.3±0.2      20.9±5.1  0/120  opened/s 200
+n_kem  limit=False  1000/s      13.1±0.2      13.7±0.2      20.2±0.1  0/120  opened/s 1000
+n_rpk  limit=True    200/s      20.5±0.5      25.3±2.8      27.7±0.6  0/116  opened/s 200
+n_rpk  limit=True   1000/s      20.8±0.7      24.7±1.5      25.6±0.7  0/118  opened/s 1000
+n_sig  limit=False     0/s      18.3±0.3      21.5±1.2       2.2±0.2  0/140  opened/s 0
+n_sig  limit=False   200/s      19.5±1.0      23.7±1.5      68.5±1.1  0/120  opened/s 200
+n_sig  limit=False  1000/s      19.5±0.6      23.2±2.3      73.8±2.6  0/119  opened/s 1000
+-- registration at 1000/s against no flood (family of 8)
+   n_rpk limit=False                              21.2 against     19.6     +8.4%  pHolm=0.00019
+   n_rpk limit=True                               20.8 against     19.6     +6.6%  pHolm=0.013
+   n_psk limit=False                              13.3 against     12.6     +6.1%  pHolm=1.3e-06
+   n_psk limit=True                               12.9 against     12.6     +2.3%  pHolm=0.014
+   n_sig limit=False                              19.5 against     18.3     +6.9%  pHolm=0.0062
+   n_sig limit=True                               19.1 against     18.3     +4.5%  pHolm=0.075  n.s.
+   n_kem limit=False                              13.1 against     12.2     +6.9%  pHolm=1.3e-06
+   n_kem limit=True                               12.8 against     12.2     +4.2%  pHolm=0.00046
+-- CPU at 1000/s against n_rpk, no rate limit (family of 4)
+   n_psk                                          21.2 against     84.2    -74.9%  pHolm=4.5e-21
+   n_sig                                          73.8 against     84.2    -12.4%  pHolm=6.6e-06
+   n_kem                                          20.2 against     84.2    -76.1%  pHolm=2.1e-17
+   n_kem against n_psk                            20.2 against     21.2     -4.8%  pHolm=0.00011

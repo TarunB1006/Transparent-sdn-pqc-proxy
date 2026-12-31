@@ -1,0 +1,108 @@
+{
+ "trials": 100,
+ "results": {
+  "native-hybrid: passive capture": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  },
+  "native-hybrid: record length changed": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  },
+  "native-hybrid: ciphertext bit flip": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  },
+  "native-hybrid: tag bit flip": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  },
+  "native-hybrid: forged record": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  },
+  "native-hybrid: record replay": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  },
+  "native-hybrid: record reordering": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  },
+  "native-hybrid: record removal": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  },
+  "native-hybrid: truncation": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  },
+  "native-hybrid: m1 ephemeral key changed": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  },
+  "native-hybrid: m2 ciphertext changed": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  },
+  "native-hybrid: suite or version changed": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  },
+  "native-hybrid: m1 replay": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  },
+  "native-hybrid: AUTH replay": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  },
+  "native-hybrid: AUTH removed": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  },
+  "native-hybrid: rogue controller": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  },
+  "native-hybrid: rogue switch": {
+   "expected": 100,
+   "UNEXPECTED": 0,
+   "error": 0,
+   "setup": 0
+  }
+ },
+ "notes": []
+}

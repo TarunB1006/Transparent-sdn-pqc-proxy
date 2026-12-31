@@ -1,0 +1,10 @@
+ok   pqsdn_hybrid pinned   unique_switch (all-traces): verified (8 steps) [3 s]
+ok   pqsdn_hybrid pinned   first_secret (all-traces): verified (7 steps) [3 s]
+ok   pqsdn_hybrid pinned   agreement_switch (all-traces): verified (10 steps) [3 s]
+ok   pqsdn_hybrid wellformed
+ok   pqsdn_hybrid pinned   executable (exists-trace): verified (16 steps) [9 s]
+ok   pqsdn_hybrid -D=NOX   secrecy_switch (all-traces): falsified - found trace (24 steps) [35 s]
+ok   pqsdn_hybrid -D=NOX   secrecy_controller (all-traces): falsified - found trace (25 steps) [73 s]
+ok   pqsdn_hybrid pinned   secrecy_switch (all-traces): verified (359 steps) [73 s]
+ok   pqsdn_hybrid pinned   agreement_controller (all-traces): verified (833 steps) [220 s]
+ok   pqsdn_hybrid pinned   secrecy_controller (all-traces): verified (940 steps) [265 s]

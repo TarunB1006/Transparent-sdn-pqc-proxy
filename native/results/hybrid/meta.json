@@ -1,0 +1,29 @@
+{
+ "minutes": {
+  "wire": 7.5,
+  "rtt_loss": 63.3,
+  "storm": 19.4,
+  "storm_emu": 24.6
+ },
+ "proxy_sha256": "0cf23f0e9494df4925c80f37d27bbaf3b21f5fd1d3e86af8efa7418df0f0f3f4",
+ "pilot": false,
+ "reps": 10,
+ "sizes": [
+  20,
+  45,
+  80,
+  125
+ ],
+ "configs": [
+  "plain",
+  "n_kem",
+  "n_hyb",
+  "n_psk",
+  "n_psk_h",
+  "n_psk_h768",
+  "n_rpk",
+  "n_rpk_h",
+  "n_x509_h"
+ ],
+ "failed": []
+}

@@ -1,0 +1,502 @@
+[
+ {
+  "config": "n_hyb",
+  "rep": 0,
+  "order": 0,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 0,
+  "order": 1,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 0,
+  "order": 2,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 0,
+  "order": 3,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 0,
+  "order": 4,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 1,
+  "order": 0,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 1,
+  "order": 1,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 1,
+  "order": 2,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 1,
+  "order": 3,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 1,
+  "order": 4,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 2,
+  "order": 0,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 2,
+  "order": 1,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 2,
+  "order": 2,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 2,
+  "order": 3,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 2,
+  "order": 4,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 3,
+  "order": 0,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 3,
+  "order": 1,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 3,
+  "order": 2,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 3,
+  "order": 3,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 3,
+  "order": 4,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 4,
+  "order": 0,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 4,
+  "order": 1,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 4,
+  "order": 2,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 4,
+  "order": 3,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 4,
+  "order": 4,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 5,
+  "order": 0,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 5,
+  "order": 1,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 5,
+  "order": 2,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 5,
+  "order": 3,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 5,
+  "order": 4,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 6,
+  "order": 0,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 6,
+  "order": 1,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 6,
+  "order": 2,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 6,
+  "order": 3,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 6,
+  "order": 4,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 7,
+  "order": 0,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 7,
+  "order": 1,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 7,
+  "order": 2,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 7,
+  "order": 3,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 7,
+  "order": 4,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 8,
+  "order": 0,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 8,
+  "order": 1,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 8,
+  "order": 2,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 8,
+  "order": 3,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 8,
+  "order": 4,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_hyb",
+  "rep": 9,
+  "order": 0,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_kem",
+  "rep": 9,
+  "order": 1,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_psk",
+  "rep": 9,
+  "order": 2,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "plain",
+  "rep": 9,
+  "order": 3,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ },
+ {
+  "config": "n_rpk",
+  "rep": 9,
+  "order": 4,
+  "registered": true,
+  "rules": 26,
+  "first_ping_loss_pct": 0.0,
+  "ping_loss_pct": 0.0,
+  "retried": false
+ }
+]
